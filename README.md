@@ -4,7 +4,7 @@ Static marketing site for Katxel and its four divisions. No build step: the
 files in this repo *are* the site, plus two small email functions in `api/`.
 
 ```
-index.html      Homepage — "Four Doors" division selector plus the story below it
+index.html      Homepage — product-style layout: hero workspace, four product cards, method, contact
 geo.html        Katxel Geo   — GIS, survey, data collection & processing
 ops.html        Katxel Ops   — HRMS, project planning, internal tools
 risk.html       Katxel Risk  — catastrophe & climate risk modelling
@@ -18,7 +18,7 @@ students/       Student testimonials shown on /learn — see students/README.md
   images/            one image per student
 
 assets/
-  site.css          Shared design system (all five pages)
+  site.css          Shared design system (the four division pages)
   site.js           Shared behaviour: nav, dropdown, reveal, counters, contact form
   internship.js     learn.html only: the internship application form
 
@@ -27,8 +27,8 @@ api/              Vercel functions that email form submissions (see Forms and em
   contact.js        enquiry form            -> mailbox + sender acknowledgement
   _lib/mail.js      shared SMTP / template helpers (not a function itself)
 package.json      the one dependency of api/ (nodemailer); Vercel installs it
-  home.css          Homepage-only: the doors, through-line, marquee, dark contact
-  home.js           Homepage-only: door canvas, scroll-scrubbed diagram, counters
+  home.css          Homepage-only, self-contained (index.html does not load site.css)
+  home.js           Homepage-only: nav hairline on scroll, seamless industries strip
   hero-lenses.js    Division-page hero canvas (one locked state per division)
   favicon.svg       Browser tab icon
   cards/            One illustration per service/track card — see below
@@ -66,10 +66,16 @@ Every component reads `var(--accent)` / `var(--accent-rgb)`, so buttons, icons,
 eyebrows, chart strokes and focus rings all follow automatically. Don't
 hard-code division colours in a component — set the variable instead.
 
-The homepage sets `data-vertical="geo"` only so shared components have an
-accent to fall back on; its four door panels each carry their own `--c` inline,
-which is why all four colours can sit on screen at once. `hero-lenses.js` is no
-longer loaded there — it now serves the division-page heroes only.
+The homepage is the exception: it is laid out like a product company's
+site (light, Inter, a product-window hero, a 2x2 grid of product cards) and
+has its own self-contained stylesheet, `assets/home.css`, instead of
+`site.css`. It still loads `site.js`, so the nav, Products dropdown, reveal,
+counters and contact form behave exactly as on the other pages; keep its
+class names (`.dd`, `#burger`, `#navLinks`, `.reveal`, `.num[data-count]`,
+`form.form`) in step with `site.js`. Each product card and icon sets its
+division colour as an RGB triple in `--c`, which is why all four colours can
+sit on screen at once. The hero's workspace window is illustrative and says
+so in its caption; its figures are not client data.
 
 ### Card illustrations
 
