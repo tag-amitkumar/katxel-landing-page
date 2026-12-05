@@ -18,7 +18,7 @@ students/       Student testimonials shown on /learn — see students/README.md
   images/            one image per student
 
 assets/
-  site.css          Shared design system (the four division pages)
+  site.css          Design system for the four division pages
   site.js           Shared behaviour: nav, dropdown, reveal, counters, contact form
   internship.js     learn.html only: the internship application form
 
@@ -28,8 +28,7 @@ api/              Vercel functions that email form submissions (see Forms and em
   _lib/mail.js      shared SMTP / template helpers (not a function itself)
 package.json      the one dependency of api/ (nodemailer); Vercel installs it
   home.css          Homepage-only, self-contained (index.html does not load site.css)
-  home.js           Homepage-only: nav hairline on scroll, seamless industries strip
-  hero-lenses.js    Division-page hero canvas (one locked state per division)
+  home.js           Homepage-only: seamless industries strip
   favicon.svg       Browser tab icon
   cards/            One illustration per service/track card — see below
 
@@ -52,36 +51,47 @@ browsing no longer works.
 
 ## The design system
 
-Everything lives in `assets/site.css`. The one thing that changes per page is
-the accent colour, set once on `<body>`:
+The whole site is laid out like a product company's (Linear, Stripe,
+Vercel): light pages, Inter with JetBrains Mono for labels, thin borders,
+and dark "app window" previews. Every page shares the same sticky nav (a
+**Products** menu listing the four divisions), the same dark contact panel
+with a white form, and the same footer.
+
+The division pages read `assets/site.css`. The one thing that changes per
+page is the accent colour, set once on `<body>`:
 
 ```html
-<body data-vertical="geo">   <!-- teal   #00C2A8 -->
+<body data-vertical="geo">   <!-- teal   #00A890 -->
 <body data-vertical="ops">   <!-- indigo #6366F1 -->
-<body data-vertical="risk">  <!-- orange #FF7A00 -->
-<body data-vertical="learn"> <!-- green  #22C55E -->
+<body data-vertical="risk">  <!-- orange #F26B00 -->
+<body data-vertical="learn"> <!-- green  #16A34A -->
 ```
 
-Every component reads `var(--accent)` / `var(--accent-rgb)`, so buttons, icons,
-eyebrows, chart strokes and focus rings all follow automatically. Don't
+Every component reads `var(--accent)` / `var(--accent-rgb)`, so eyebrows,
+icons, chips, step dots and focus rings all follow automatically. Don't
 hard-code division colours in a component — set the variable instead.
+Primary buttons are the brand blue (`#2563EB`) on every page.
 
-The homepage is the exception: it is laid out like a product company's
-site (light, Inter, a product-window hero, a 2x2 grid of product cards) and
-has its own self-contained stylesheet, `assets/home.css`, instead of
-`site.css`. It still loads `site.js`, so the nav, Products dropdown, reveal,
-counters and contact form behave exactly as on the other pages; keep its
-class names (`.dd`, `#burger`, `#navLinks`, `.reveal`, `.num[data-count]`,
-`form.form`) in step with `site.js`. Each product card and icon sets its
-division colour as an RGB triple in `--c`, which is why all four colours can
-sit on screen at once. The hero's workspace window is illustrative and says
-so in its caption; its figures are not client data.
+Each division hero is the copy on the left and an illustrative product
+window on the right (`.win` / `.wv-*` in `site.css`). The window's figures
+come from the page's own copy where it has them; the rest is labelled
+"Illustrative preview" in its caption, so nothing reads as client data.
+
+The homepage is the exception: it has its own self-contained stylesheet,
+`assets/home.css`, and does not load `site.css`, because many class names
+mean different things on the two (`.stats`, `.steps`, `.panel` …). Nav,
+footer and form values are kept identical in both files; change them in
+both. Both kinds of page load `site.js`, so keep the class names it drives
+(`header.nav`, `.dd`, `#burger`, `#navLinks`, `.reveal`, `.stagger`,
+`.num[data-count]`, `form.form`) in step with it. On the homepage each
+product card and icon sets its division colour as an RGB triple in `--c`,
+which is why all four colours can sit on screen at once.
 
 ### Card illustrations
 
 Every service and track card carries a full-bleed banner from `assets/cards/`.
 The artwork is deliberately colour-agnostic — white line art on a transparent
-field — and the division accent comes from the gradient behind it, so the same
+field — and the division accent comes from the dark gradient behind it, so the same
 file works on any page (`remote-sensing.svg` and `drone.svg` are each used on
 two). To swap one for a photograph, just point the `<img src>` at your image;
 it is object-fit cover at 560x240, so a wide crop works best.
@@ -90,7 +100,8 @@ it is object-fit cover at 560x240, so a wide crop works best.
 
 Copy the closest existing division page, then change: `<title>`, the meta
 description, `<link rel="canonical">`, the OG tags, `data-vertical`, the nav
-`aria-current`, and the hidden `division` field in the contact form. Nav and
+`aria-current` (on that page's item in the Products menu), the hero window,
+and the hidden `division` field in the contact form. Nav and
 footer markup are duplicated across pages on purpose — it keeps the site
 buildless and keeps every link crawlable.
 
