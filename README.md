@@ -1,13 +1,12 @@
 # Katxel — landing site
 
-Static marketing site for Katxel and its four divisions. No build step: the
+Static marketing site for Katxel and its three products. No build step: the
 files in this repo *are* the site, plus two small email functions in `api/`.
 
 ```
-index.html      Homepage — product-style layout: hero workspace, four product cards, method, contact
-geo.html        Katxel Geo   — GIS, survey, data collection & processing
-ops.html        Katxel Ops   — HRMS, project planning, internal tools
-risk.html       Katxel Risk  — catastrophe & climate risk modelling
+index.html      Homepage — product-style layout: Ops workflow window, three product cards, method, contact
+ops.html        Katxel Ops   — SaaS, process automation, business software & applications
+geo.html        Katxel Geo   — GIS survey & data preparation
 learn.html      Katxel Learn — IT & GIS training, internships & placement
 vercel.json     Clean-URL config (see Deploying)
 
@@ -18,7 +17,7 @@ students/       Student testimonials shown on /learn — see students/README.md
   images/            one image per student
 
 assets/
-  site.css          Design system for the four division pages
+  site.css          Design system for the three product pages
   site.js           Shared behaviour: nav, dropdown, reveal, counters, contact form
   internship.js     learn.html only: the internship application form
 
@@ -32,8 +31,6 @@ package.json      the one dependency of api/ (nodemailer); Vercel installs it
   favicon.svg       Browser tab icon
   cards/            One illustration per service/track card — see below
 
-flood_ganges.gif        Ganges floodplain model output — shown on risk.html
-hero_anim_preview.jpg   Social/OG preview image for risk.html
 ```
 
 ## Running it locally
@@ -54,16 +51,15 @@ browsing no longer works.
 The whole site is laid out like a product company's (Linear, Stripe,
 Vercel): light pages, Inter with JetBrains Mono for labels, thin borders,
 and dark "app window" previews. Every page shares the same sticky nav (a
-**Products** menu listing the four divisions), the same dark contact panel
+**Products** menu listing the three products: Ops, Geo, Learn, in that order), the same dark contact panel
 with a white form, and the same footer.
 
 The division pages read `assets/site.css`. The one thing that changes per
 page is the accent colour, set once on `<body>`:
 
 ```html
-<body data-vertical="geo">   <!-- teal   #00A890 -->
 <body data-vertical="ops">   <!-- indigo #6366F1 -->
-<body data-vertical="risk">  <!-- orange #F26B00 -->
+<body data-vertical="geo">   <!-- teal   #00A890 -->
 <body data-vertical="learn"> <!-- green  #16A34A -->
 ```
 
@@ -85,7 +81,8 @@ both. Both kinds of page load `site.js`, so keep the class names it drives
 (`header.nav`, `.dd`, `#burger`, `#navLinks`, `.reveal`, `.stagger`,
 `.num[data-count]`, `form.form`) in step with it. On the homepage each
 product card and icon sets its division colour as an RGB triple in `--c`,
-which is why all four colours can sit on screen at once.
+which is why all three colours can sit on screen at once. (`--warn`, orange,
+marks late / absent / needs-attention states only; it is not a product colour.)
 
 ### Card illustrations
 
@@ -169,26 +166,24 @@ forms fall back to the pre-filled email there.
 
 ## Before this goes live
 
-- [ ] **OG images for `index.html`, `geo.html`, `ops.html`.** Only `risk.html`
-      has one. 1200×630 PNG or JPG, then add `og:image` + `twitter:image`.
+- [ ] **OG images for every page.** None has one yet. 1200×630 PNG or JPG,
+      then add `og:image` + `twitter:image`.
 - [ ] **Real social links.** The footer icons currently point at WhatsApp,
       email and phone. Swap in LinkedIn etc. once those accounts exist.
 - [ ] **A business email domain.** The site says `katxel.in` but every address
       is `info.katxel@gmail.com`. For insurance and government buyers that
       mismatch costs credibility.
-- [ ] **Verify the Risk case studies and testimonials.** The four case-study
-      figures and three testimonials on `risk.html` carry no attribution. If
-      they aren't backed by real engagements, cut them — anonymous claims are
-      worse than a shorter page.
 - [ ] **Confirm the Learn programme details.** Track names, the 8-week cohort
       length, module breakdowns and "3 live projects" were written as a
       structure to react to, not from a delivered syllabus. Fix them before
       anyone enrols. The page deliberately claims placement *support* and no
       placement *rate* — do not add one unless it is real and measured.
-- [ ] **Confirm the Geo and Ops copy.** Both pages were written from the
+- [ ] **Confirm the Ops and Geo copy.** Both pages were written from the
       service list, not from real project history. Check the specifics
-      (accuracy figures, timelines, stack) match what you actually offer.
-- [ ] **Analytics.** With four divisions you'll want to know which one draws
+      (accuracy figures, timelines, stack, deployment options, what the SaaS
+      offer includes, the FAQ answers) match what you actually offer. The
+      numbers inside the illustrative product windows are samples.
+- [ ] **Analytics.** With three products you'll want to know which one draws
       traffic. Plausible or GA4, one snippet in each page's `<head>`.
 
 ## Deploying
@@ -205,13 +200,14 @@ extension and every internal link uses the short form:
 | File | URL |
 |---|---|
 | `index.html` | `/` |
-| `geo.html` | `/geo` |
 | `ops.html` | `/ops` |
-| `risk.html` | `/risk` |
+| `geo.html` | `/geo` |
 | `learn.html` | `/learn` |
 
 Vercel also 308-redirects `/geo.html` → `/geo` automatically, so older links
-and bookmarks keep working. `/home` and `/index` redirect to `/`.
+and bookmarks keep working. `/home` and `/index` redirect to `/`. `/risk`
+(the retired Katxel Risk page) redirects to `/` with a temporary redirect, so
+it can be reused later.
 
 Two things to keep in mind when editing:
 

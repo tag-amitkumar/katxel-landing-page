@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 240" width="560" height="240" role="img" aria-hidden="true" focusable="false">
+  <g stroke="#fff" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".06">
+    <path d="M0 60h560M0 120h560M0 180h560M140 0v240M280 0v240M420 0v240"/>
+  </g>
+  <g stroke="#fff" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity=".85">
+    <rect x="234" y="32" width="92" height="176" rx="14"/>
+    <path d="M268 44h24"/>
+  </g>
+  <g fill="#fff">
+    <rect x="248" y="62" width="44" height="6" rx="3" opacity=".7"/>
+    <rect x="248" y="78" width="64" height="16" rx="4" opacity=".2"/>
+    <rect x="248" y="102" width="64" height="16" rx="4" opacity=".2"/>
+    <rect x="248" y="126" width="30" height="28" rx="4" opacity=".35"/>
+    <rect x="282" y="126" width="30" height="28" rx="4" opacity=".2"/>
+    <rect x="248" y="166" width="64" height="22" rx="6" opacity=".7"/>
+  </g>
+  <g stroke="#fff" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity=".85">
+    <path d="M160 156s-24-26-24-46a24 24 0 0 1 48 0c0 20-24 46-24 46z"/>
+    <circle cx="160" cy="110" r="8"/>
+  </g>
+  <g stroke="#fff" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity=".85">
+    <path d="M374 104a30 30 0 0 1 52 4"/><path d="M428 92v16h-16"/>
+    <path d="M426 140a30 30 0 0 1-52-4"/><path d="M372 152v-16h16"/>
+  </g>
+  <path d="M196 120h30M334 120h30" stroke="#fff" stroke-width="2" stroke-dasharray="4 5" opacity=".45"/>
+</svg>
