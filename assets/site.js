@@ -6,6 +6,14 @@
   'use strict';
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+  /* ---------- hairline under the sticky nav once the page has scrolled ---------- */
+  var nav = document.querySelector('header.nav');
+  if (nav) {
+    var onScroll = function () { nav.classList.toggle('scrolled', window.scrollY > 8); };
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+  }
+
   /* ---------- mobile menu ---------- */
   var burger = document.getElementById('burger');
   var navLinks = document.getElementById('navLinks');

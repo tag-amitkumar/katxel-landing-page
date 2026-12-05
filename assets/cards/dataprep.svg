@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 240" width="560" height="240" role="img" aria-hidden="true" focusable="false">
+  <g stroke="#fff" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".06">
+    <path d="M0 60h560M0 120h560M0 180h560M140 0v240M280 0v240M420 0v240"/>
+  </g>
+  <g stroke="#fff" fill="none" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="5 5" opacity=".5">
+    <path d="M118 66 L186 58 L194 116 L124 122 Z"/>
+    <path d="M136 124 L206 116 L214 178 L142 184 Z"/>
+    <path d="M190 62 L232 70 L226 118"/>
+  </g>
+  <g fill="#fff" opacity=".55">
+    <circle cx="104" cy="150" r="3"/><circle cx="214" cy="96" r="3"/><circle cx="168" cy="200" r="3"/><circle cx="96" cy="98" r="3"/><circle cx="228" cy="150" r="3"/>
+  </g>
+  <path d="M248 120h56" stroke="#fff" stroke-width="2" stroke-dasharray="4 5" opacity=".45"/>
+  <path d="M300 111l10 9-10 9" stroke="#fff" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+  <g fill="#fff" opacity=".2"><rect x="338" y="66" width="52" height="52"/><rect x="394" y="122" width="52" height="52"/></g>
+  <g stroke="#fff" fill="none" stroke-width="2.4" stroke-linejoin="round" opacity=".85">
+    <path d="M336 64h112v112H336z"/>
+    <path d="M392 64v112M336 120h112"/>
+  </g>
+  <g stroke="#fff" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity=".9">
+    <circle cx="458" cy="62" r="16"/><path d="m451 62 5 5 9-10"/>
+  </g>
+</svg>

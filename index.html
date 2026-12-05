@@ -3,21 +3,21 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Katxel — Geospatial, Business Software, Catastrophe Risk &amp; Training</title>
-<meta name="description" content="Katxel builds four things well: geospatial survey and data processing, business software like HRMS and project planning, catastrophe &amp; climate risk modelling, and IT and GIS training with placement. One engineering team, four disciplines.">
+<title>Katxel — SaaS, Process Automation, GIS Data &amp; Training</title>
+<meta name="description" content="Katxel builds SaaS products, process automation and business software for operations teams, prepares GIS survey data ready for analysis, and trains IT and GIS talent through cohorts and internships. Three products, one engineering team.">
 <link rel="canonical" href="https://katxel.in/">
+<meta name="theme-color" content="#FFFFFF">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Katxel">
 <meta property="og:url" content="https://katxel.in/">
-<meta property="og:title" content="Katxel — Geospatial, Business Software, Catastrophe Risk & Training">
-<meta property="og:description" content="Four disciplines, one engineering team: Katxel Geo, Katxel Ops, Katxel Risk and Katxel Learn.">
+<meta property="og:title" content="Katxel — SaaS, Process Automation, GIS Data & Training">
+<meta property="og:description" content="Three products, one engineering team: Katxel Ops for SaaS and process automation, Katxel Geo for GIS survey and data preparation, and Katxel Learn for training and internships.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=2026-10-21.2">
-<link rel="stylesheet" href="assets/home.css?v=2026-10-21.2">
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/home.css?v=2026-12-05b">
 <script>document.documentElement.classList.add('anim')</script>
 <script type="application/ld+json">
 {
@@ -27,42 +27,40 @@
   "url":"https://katxel.in/",
   "email":"info.katxel@gmail.com",
   "address":{"@type":"PostalAddress","addressRegion":"Delhi NCR","addressCountry":"IN"},
-  "description":"Geospatial data services, business software engineering, catastrophe & climate risk modelling, and technical training.",
+  "description":"SaaS products, process automation and business software; GIS survey and data preparation; and IT and GIS training.",
   "department":[
-    {"@type":"Organization","name":"Katxel Geo","url":"https://katxel.in/geo"},
     {"@type":"Organization","name":"Katxel Ops","url":"https://katxel.in/ops"},
-    {"@type":"Organization","name":"Katxel Risk","url":"https://katxel.in/risk"},
+    {"@type":"Organization","name":"Katxel Geo","url":"https://katxel.in/geo"},
     {"@type":"Organization","name":"Katxel Learn","url":"https://katxel.in/learn"}
   ]
 }
 </script>
 </head>
-<body class="home" data-vertical="geo">
+<body class="home">
 <a class="skip" href="#main">Skip to content</a>
 
-<!-- NAV -->
+<!-- ================= NAV ================= -->
 <header class="nav">
   <div class="wrap nav-inner">
     <a href="/" class="logo" aria-label="Katxel home">
-      <svg class="mark" viewBox="0 0 128 128" role="img" aria-label="Katxel logo" xmlns="http://www.w3.org/2000/svg">
+      <svg class="mark" viewBox="0 0 128 128" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
         <defs>
           <linearGradient id="kg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#2563EB"/><stop offset="100%" stop-color="#06B6D4"/></linearGradient>
           <mask id="km"><rect width="128" height="128" fill="black"/><polygon fill="white" points="64,8 20,32 20,96 64,120 108,96 108,32"/><line x1="-20" y1="85.54" x2="148" y2="-4.92" stroke="black" stroke-width="14" stroke-linecap="round"/><line x1="-20" y1="42.46" x2="148" y2="132.92" stroke="black" stroke-width="14" stroke-linecap="round"/></mask>
         </defs>
-        <g mask="url(#km)"><polygon fill="url(#kg)" points="64,8 20,32 20,96 64,120 108,96 108,32"/><polygon fill="none" stroke="#0EA5E9" stroke-width="3" points="64,8 20,32 20,96 64,120 108,96 108,32"/></g>
+        <g mask="url(#km)"><polygon fill="url(#kg)" points="64,8 20,32 20,96 64,120 108,96 108,32"/></g>
       </svg>
       KATXEL
     </a>
     <nav class="nav-links" id="navLinks" aria-label="Primary">
       <div class="dd" data-open="false">
-        <button type="button" aria-expanded="false" aria-haspopup="true">Divisions
+        <button type="button" aria-expanded="false" aria-haspopup="true">Products
           <svg class="caret" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </button>
         <div class="dd-panel">
-          <a class="dd-item" href="/geo"><i class="di-dot" style="background:var(--geo)"></i><span><b>Katxel Geo</b><span>GIS, survey, data collection &amp; processing</span></span></a>
-          <a class="dd-item" href="/ops"><i class="di-dot" style="background:var(--ops)"></i><span><b>Katxel Ops</b><span>HRMS, project planning &amp; internal tools</span></span></a>
-          <a class="dd-item" href="/risk"><i class="di-dot" style="background:var(--risk)"></i><span><b>Katxel Risk</b><span>Catastrophe &amp; climate risk modelling</span></span></a>
-          <a class="dd-item" href="/learn"><i class="di-dot" style="background:var(--learn)"></i><span><b>Katxel Learn</b><span>IT &amp; GIS training, internships &amp; placement</span></span></a>
+          <a class="dd-item" href="/ops" style="--c:var(--ops-rgb)"><span class="dd-ico"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg></span><span><b>Katxel Ops</b><small>SaaS, process automation &amp; business software</small></span></a>
+          <a class="dd-item" href="/geo" style="--c:var(--geo-rgb)"><span class="dd-ico"><svg viewBox="0 0 24 24"><path d="M12 2 2 7l10 5 10-5-10-5z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg></span><span><b>Katxel Geo</b><small>GIS survey &amp; data preparation</small></span></a>
+          <a class="dd-item" href="/learn" style="--c:var(--learn-rgb)"><span class="dd-ico"><svg viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></span><span><b>Katxel Learn</b><small>IT &amp; GIS training, internships &amp; placement</small></span></a>
         </div>
       </div>
       <a href="#method">Method</a>
@@ -72,8 +70,8 @@
       <a href="#contact" class="only-mobile">Contact</a>
     </nav>
     <div class="nav-cta">
-      <a href="#contact" class="btn btn-ghost">Talk to us</a>
-      <a href="#contact" class="btn btn-primary">Start a project</a>
+      <a href="#contact" class="btn btn-sm btn-line">Talk to us</a>
+      <a href="#contact" class="btn btn-sm btn-dark">Start a project</a>
       <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Menu"><span></span><span></span><span></span></button>
     </div>
   </div>
@@ -81,220 +79,354 @@
 
 <main id="main">
 
-<!-- ================= FOUR DOORS ================= -->
-<div class="doors" id="doors">
-  <canvas id="doorCanvas" aria-hidden="true"></canvas>
-
-  <div class="door" data-open="true" data-k="geo" data-href="/geo" style="--c:var(--geo-rgb);--k:9.6cqw">
-    <span class="glow"></span><span class="veil"></span>
-    <div class="inner">
-      <span class="hk">Geospatial</span>
-      <h2>Katxel Geo</h2>
-      <p class="glimpse">Survey, capture and processing — field to finished layer.</p>
-      <div class="more"><div>
-        <div class="services"><span>Topographic survey</span><span>Drone &amp; LiDAR</span><span>Remote sensing</span><span>Web GIS</span></div>
-        <a class="enter" href="/geo">Enter Geo <span class="arw">→</span></a>
-      </div></div>
-    </div>
-  </div>
-
-  <div class="door" data-k="ops" data-href="/ops" style="--c:var(--ops-rgb);--k:12cqw">
-    <span class="glow"></span><span class="veil"></span>
-    <div class="inner">
-      <span class="hk">Software</span>
-      <h2>Katxel Ops</h2>
-      <p class="glimpse">HRMS, planning and internal tools shaped to how you work.</p>
-      <div class="more"><div>
-        <div class="services"><span>HRMS &amp; payroll</span><span>Project planning</span><span>Dashboards</span><span>Automation</span></div>
-        <a class="enter" href="/ops">Enter Ops <span class="arw">→</span></a>
-      </div></div>
-    </div>
-  </div>
-
-  <div class="door" data-k="risk" data-href="/risk" style="--c:var(--risk-rgb);--k:19cqw">
-    <span class="glow"></span><span class="veil"></span>
-    <div class="inner">
-      <span class="hk">Risk</span>
-      <h2>Katxel Risk</h2>
-      <p class="glimpse">Catastrophe and climate modelling, hazard through to loss.</p>
-      <div class="more"><div>
-        <div class="services"><span>Flood</span><span>Earthquake</span><span>Cyclone</span><span>Portfolio loss</span></div>
-        <a class="enter" href="/risk">Enter Risk <span class="arw">→</span></a>
-      </div></div>
-    </div>
-  </div>
-
-  <div class="door" data-k="learn" data-href="/learn" style="--c:var(--learn-rgb);--k:12cqw">
-    <span class="glow"></span><span class="veil"></span>
-    <div class="inner">
-      <span class="hk">Training</span>
-      <h2>Katxel Learn</h2>
-      <p class="glimpse">IT and GIS training, internships and placement support.</p>
-      <div class="more"><div>
-        <div class="services"><span>GIS training</span><span>Web &amp; data</span><span>Internships</span><span>Corporate</span></div>
-        <a class="enter" href="/learn">Enter Learn <span class="arw">→</span></a>
-      </div></div>
-    </div>
-  </div>
-
-</div>
-
-<div class="scrollcue"><i></i> Or read how we work <i></i></div>
-
-<!-- ================= THROUGH-LINE ================= -->
-<section class="thread" id="method">
+<!-- ================= HERO ================= -->
+<section class="hero">
   <div class="wrap">
-    <div class="hhead hrv">
-      <span class="hk">The through-line</span>
-      <h2>Four disciplines, one habit</h2>
-      <p>Surveying a floodplain, building a web application, modelling the flood, teaching a cohort — they
-         look unrelated. They are the same move: take the world as it actually is, and turn it into
-         something a decision can rest on.</p>
+    <div class="hero-copy">
+      <a class="pill" href="/learn#apply-internship"><b>Learn</b> Internship applications are open <span class="arw">→</span></a>
+      <h1>Software that runs your operations. <span class="grad">Data you can build on.</span></h1>
+      <p class="lead">Katxel builds SaaS products, process automation and business applications for operations teams, prepares GIS survey data ready for analysis, and trains the people who use both. Three products, one engineering team, and everything we build is yours to keep.</p>
+      <div class="hero-ctas">
+        <a href="#contact" class="btn btn-brand">Start a project <span class="arw">→</span></a>
+        <a href="#products" class="btn btn-line">Explore products</a>
+      </div>
+      <div class="hero-meta">
+        <span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>You own the data and source</span>
+        <span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Pilot before you scale</span>
+        <span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Reply within one business day</span>
+      </div>
     </div>
 
-    <div class="thread-stage hrv">
-      <svg viewBox="0 0 1200 400" id="threadSvg" role="img" aria-label="Four division strands converging into a single line through capture, structure, model and deliver.">
-        <g>
-          <line class="stage-tick" x1="150" y1="42" x2="150" y2="358"/>
-          <line class="stage-tick" x1="420" y1="42" x2="420" y2="358"/>
-          <line class="stage-tick" x1="690" y1="42" x2="690" y2="358"/>
-          <line class="stage-tick" x1="940" y1="42" x2="940" y2="358"/>
-          <text class="stage-label" x="150" y="30" text-anchor="middle">Capture</text>
-          <text class="stage-label" x="420" y="30" text-anchor="middle">Structure</text>
-          <text class="stage-label" x="690" y="30" text-anchor="middle">Model</text>
-          <text class="stage-label" x="940" y="30" text-anchor="middle">Deliver</text>
-        </g>
-        <path class="thread-strand" data-s style="stroke:#00C2A8" d="M0 80  C 300 80, 460 96, 600 148 S 760 196 840 200"/>
-        <path class="thread-strand" data-s style="stroke:#6366F1" d="M0 160 C 300 160, 470 170, 620 186 S 780 199 840 200"/>
-        <path class="thread-strand" data-s style="stroke:#FF7A00" d="M0 240 C 300 240, 470 230, 620 214 S 780 201 840 200"/>
-        <path class="thread-strand" data-s style="stroke:#22C55E" d="M0 320 C 300 320, 460 304, 600 252 S 760 204 840 200"/>
-        <path class="thread-trunk" data-t d="M840 200 H1090"/>
-        <circle id="threadDot" cx="840" cy="200" r="5.5" fill="#fff" opacity="0"/>
-        <text class="thread-out" x="1110" y="206" opacity="0" id="threadOut">A decision you can defend</text>
-      </svg>
-      <div class="thread-legend">
-        <span><i style="background:var(--geo)"></i>Geo</span>
-        <span><i style="background:var(--ops)"></i>Ops</span>
-        <span><i style="background:var(--risk)"></i>Risk</span>
-        <span><i style="background:var(--learn)"></i>Learn</span>
+    <!-- Product window: an illustrative Katxel Ops workspace -->
+    <div class="shot">
+      <div class="win" role="img" aria-label="Illustrative Katxel Ops workspace: a purchase-approval workflow that starts from a request form, waits for a manager, sends large amounts to finance, raises a purchase order and notifies the requester, next to approval-time and workflow-run figures.">
+        <div class="win-bar">
+          <div class="dots"><i></i><i></i><i></i></div>
+          <span class="crumb">katxel / ops / workflows / <b>purchase-approvals</b></span>
+          <span class="tag"><i class="live"></i>Live · v12</span>
+        </div>
+        <div class="win-body">
+          <div class="side" aria-hidden="true">
+            <div class="grp">Workspace</div>
+            <span class="on"><i style="background:var(--ops)"></i>Workflows<em>12</em></span>
+            <span><i style="background:var(--ops)"></i>Approvals<em>18</em></span>
+            <span><i style="background:var(--ops)"></i>People &amp; attendance</span>
+            <span><i style="background:var(--ops)"></i>Projects</span>
+            <span><i style="background:var(--ops)"></i>Dashboards</span>
+            <div class="grp">Data</div>
+            <span><i style="background:var(--geo)"></i>Site survey<em>GIS</em></span>
+            <span><i style="background:var(--geo)"></i>Field forms</span>
+            <div class="grp">Team</div>
+            <span><i style="background:var(--learn)"></i>Onboarding course</span>
+          </div>
+
+          <div class="canvas" aria-hidden="true">
+            <div class="canvas-tools"><span class="on">Editor</span><span>Runs</span><span>Versions</span></div>
+            <div class="flow">
+              <div class="fnode" style="--i:0"><span class="fi"><svg viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg></span><span class="ft"><small>Trigger</small><b>Purchase request submitted</b></span><em>Form</em></div>
+              <div class="fnode" style="--i:1"><span class="fi"><svg viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="m16 11 2 2 4-4"/></svg></span><span class="ft"><small>Approval</small><b>Manager approves</b></span><em>SLA 24 h</em></div>
+              <div class="fnode cond" style="--i:2"><span class="fi"><svg viewBox="0 0 24 24"><path d="M12 2.5 21.5 12 12 21.5 2.5 12z"/></svg></span><span class="ft"><small>Condition</small><b>Amount over ₹50,000?</b></span></div>
+              <div class="fsplit">
+                <div class="fnode" style="--i:3"><span class="fi"><svg viewBox="0 0 24 24"><path d="M6 3h12M6 8h12M6 13l8.5 8M6 13h3"/><path d="M9 13c6.67 0 6.67-10 0-10"/></svg></span><span class="ft"><small>Yes</small><b>Finance review</b></span></div>
+                <div class="fnode ok" style="--i:3"><span class="fi"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span><span class="ft"><small>No</small><b>Auto-approve</b></span></div>
+              </div>
+              <div class="fnode" style="--i:4"><span class="fi"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></span><span class="ft"><small>Action</small><b>Raise PO in your ERP</b></span><em>API</em></div>
+              <div class="fnode" style="--i:5"><span class="fi"><svg viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></span><span class="ft"><small>Action</small><b>Notify the requester</b></span><em>Email</em></div>
+            </div>
+            <div class="canvas-run"><i></i>Run #1,284 completed in 3.2 s</div>
+          </div>
+
+          <div class="panel" aria-hidden="true">
+            <div class="card-s">
+              <div class="k">Average approval time <span class="chip ok">↓ 62%</span></div>
+              <div class="v">4.2 h<small>was 11 h</small></div>
+            </div>
+            <div class="card-s">
+              <div class="k">Runs this week</div>
+              <div class="bars">
+                <div>Purchases<u style="--w:86%"></u><b>412</b></div>
+                <div>Leave<u style="--w:64%"></u><b>306</b></div>
+                <div>Site reports<u style="--w:47%"></u><b>224</b></div>
+                <div>Invoices<u style="--w:33%"></u><b>158</b></div>
+              </div>
+            </div>
+            <div class="card-s">
+              <div class="k">Steps automated <span class="chip in">12 weeks</span></div>
+              <svg class="ep" viewBox="0 0 236 76" preserveAspectRatio="none">
+                <defs><linearGradient id="epg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6366F1" stop-opacity=".22"/><stop offset="1" stop-color="#6366F1" stop-opacity="0"/></linearGradient></defs>
+                <g stroke="#E6E8EE" stroke-width="1"><path d="M0 19H236M0 38H236M0 57H236"/></g>
+                <path d="M0 70 L 20 68 L 40 66 L 60 60 L 80 61 L 100 52 L 120 46 L 140 40 L 160 31 L 180 27 L 200 18 L 218 14 L 236 9 V76 H0 Z" fill="url(#epg)"/>
+                <path d="M0 70 L 20 68 L 40 66 L 60 60 L 80 61 L 100 52 L 120 46 L 140 40 L 160 31 L 180 27 L 200 18 L 218 14 L 236 9" fill="none" stroke="#6366F1" stroke-width="2" stroke-linejoin="round"/>
+                <circle cx="200" cy="18" r="3.5" fill="#fff" stroke="#6366F1" stroke-width="2"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="shot-cap">Illustrative workspace. Your workflows, modules and dashboards are built around how your team works.</p>
+  </div>
+</section>
+
+<!-- ================= INDUSTRIES ================= -->
+<section class="inds" aria-label="Industries served">
+  <div class="wrap">
+    <span class="label">Built for teams in</span>
+    <div class="marquee">
+      <div class="track">
+        <span>Manufacturing</span><span>Engineering &amp; EPC</span><span>Infrastructure</span><span>Real estate</span><span>Logistics</span>
+        <span>Retail &amp; distribution</span><span>Energy &amp; utilities</span><span>Government</span><span>Banking</span>
+        <span>Urban planning</span><span>Mining</span><span>Agriculture</span><span>Telecom</span><span>Education</span>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ================= STATS ================= -->
-<section class="hstats">
+<!-- ================= PRODUCTS ================= -->
+<section class="sec" id="products">
   <div class="wrap">
-    <div class="hstat hrv"><div class="n" data-to="4">0</div><div class="l">Specialist divisions</div></div>
-    <div class="hstat hrv hrv-d1"><div class="n" data-to="10" data-suf="+">0</div><div class="l">Years of engineering practice</div></div>
-    <div class="hstat hrv hrv-d2"><div class="n" data-to="6" data-suf="+">0</div><div class="l">Hazard models built</div></div>
-    <div class="hstat hrv hrv-d3"><div class="n" data-to="1">0</div><div class="l">Team, end to end</div></div>
+    <div class="sec-head reveal">
+      <span class="label">Products</span>
+      <h2>Three products. <span class="dim">One engineering team that builds every one of them.</span></h2>
+    </div>
+
+    <div class="products">
+      <!-- OPS (featured) -->
+      <article class="prod wide reveal" style="--c:var(--ops-rgb)">
+        <div class="prod-copy">
+          <div class="prod-top"><span class="prod-ico"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg></span><b>Katxel Ops</b><span class="label">SaaS &amp; automation</span></div>
+          <h3>SaaS, process automation and business applications, built around how your team already works.</h3>
+          <p>Replace spreadsheets, email chains and paper forms with software your team runs every day: approvals that route themselves, HR and project tools behind one login, and dashboards that update on their own.</p>
+          <ul class="pillars">
+            <li><b>SaaS products</b><span>Multi-user web apps with roles, audit trails and secure hosting.</span></li>
+            <li><b>Process automation</b><span>Approvals, reminders, document flows and scheduled reports.</span></li>
+            <li><b>Ops software &amp; applications</b><span>HRMS, project planning, inventory, field apps and dashboards.</span></li>
+          </ul>
+          <a class="link" href="/ops">Explore Ops <span class="arw">→</span></a>
+        </div>
+        <div class="prod-vis" aria-hidden="true">
+          <div class="frame">
+            <div class="fh"><b>Workspace · modules</b><span>5 of 6 enabled</span></div>
+            <div class="mods">
+                <div><span class="mi"><svg viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></span><b>HR &amp; attendance</b><small>148 people</small></div>
+                <div><span class="mi"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg></span><b>Approvals</b><small>12 workflows</small></div>
+                <div><span class="mi"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="10" height="4" rx="1"/><rect x="8" y="10" width="12" height="4" rx="1"/><rect x="5" y="16" width="8" height="4" rx="1"/></svg></span><b>Projects</b><small>9 live plans</small></div>
+                <div><span class="mi"><svg viewBox="0 0 24 24"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="m3 8 9 5 9-5M12 13v8"/></svg></span><b>Inventory</b><small>3 sites</small></div>
+                <div><span class="mi"><svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></span><b>Dashboards</b><small>21 reports</small></div>
+                <div class="off"><span class="mi"><svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="14" rx="2"/><path d="M2 10h20M16 15h2"/></svg></span><b>Payroll</b><small>Not enabled</small></div>
+            </div>
+            <div class="acts">
+              <span class="label">Activity</span>
+              <div><i class="live"></i>Leave request approved · Field team B<em>2 min</em></div>
+              <div><i style="background:var(--geo)"></i>Site report filed with GPS photos<em>14 min</em></div>
+              <div><i style="background:var(--ops)"></i>Invoice sent to finance for review<em>1 h</em></div>
+              <div><i style="background:var(--ops)"></i>Weekly project report emailed to 6 managers<em>Mon</em></div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- GEO -->
+      <article class="prod reveal" style="--c:var(--geo-rgb)">
+        <div class="prod-copy">
+          <div class="prod-top"><span class="prod-ico"><svg viewBox="0 0 24 24"><path d="M12 2 2 7l10 5 10-5-10-5z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg></span><b>Katxel Geo</b><span class="label">GIS data</span></div>
+          <h3>GIS survey and data preparation, from field capture to layers ready for analysis.</h3>
+          <div class="feat"><span>Topographic survey</span><span>Drone &amp; photogrammetry</span><span>Digitisation</span><span>Cleaning &amp; QC</span><span>Geodatabases</span></div>
+          <a class="link" href="/geo">Explore Geo <span class="arw">→</span></a>
+        </div>
+        <div class="prod-vis" aria-hidden="true">
+          <div class="frame">
+            <div class="fh"><b>Survey · Block 7</b><span>Cleaned · QC passed</span></div>
+            <svg viewBox="0 0 400 150" preserveAspectRatio="xMidYMid slice">
+              <g fill="none" stroke="#00A890">
+                <path stroke-opacity=".18" d="M40 120 C 40 40, 180 10, 260 30 S 390 90, 340 130 S 80 170, 40 120 Z"/>
+                <path stroke-opacity=".28" d="M80 112 C 80 55, 180 35, 250 48 S 350 95, 315 118 S 110 150, 80 112 Z"/>
+                <path stroke-opacity=".42" d="M120 104 C 125 70, 190 58, 240 66 S 305 98, 285 110 S 140 128, 120 104 Z"/>
+                <path stroke-opacity=".65" d="M160 96 C 165 80, 200 76, 228 82 S 262 98, 248 104 S 172 110, 160 96 Z"/>
+              </g>
+              <path d="M30 40 L 120 24 L 236 70 L 352 50" fill="none" stroke="#0A0D14" stroke-width="1.2" stroke-dasharray="3 4"/>
+              <g fill="#fff" stroke="#0A0D14" stroke-width="1.5">
+                <path d="M30 34 l6 10 h-12 z"/><path d="M120 18 l6 10 h-12 z"/><path d="M236 64 l6 10 h-12 z"/><path d="M352 44 l6 10 h-12 z"/>
+              </g>
+              <g fill="#00A890"><circle cx="70" cy="86" r="3"/><circle cx="150" cy="128" r="3"/><circle cx="300" cy="22" r="3"/><circle cx="210" cy="92" r="3"/><circle cx="330" cy="104" r="3"/><circle cx="96" cy="60" r="3"/></g>
+              <g font-family="JetBrains Mono, monospace" font-size="9" fill="#5F6878"><text x="246" y="78">GCP-03</text><text x="362" y="48">GCP-04</text></g>
+            </svg>
+          </div>
+        </div>
+      </article>
+
+      <!-- LEARN -->
+      <article class="prod reveal d1" style="--c:var(--learn-rgb)">
+        <div class="prod-copy">
+          <div class="prod-top"><span class="prod-ico"><svg viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></span><b>Katxel Learn</b><span class="label">Training</span></div>
+          <h3>IT and GIS training that ends in work you can show.</h3>
+          <div class="feat"><span>GIS training</span><span>Web &amp; data</span><span>Internships</span><span>Corporate</span></div>
+          <a class="link" href="/learn">Explore Learn <span class="arw">→</span></a>
+        </div>
+        <div class="prod-vis" aria-hidden="true">
+          <div class="frame">
+            <div class="fh"><b>Cohort progress</b><span>Live projects</span></div>
+            <div class="cohort">
+              <div><i>GF</i>GIS fundamentals<u style="--w:100%"></u></div>
+              <div><i>SA</i>Spatial analysis<u style="--w:82%"></u></div>
+              <div><i>RS</i>Remote sensing<u style="--w:58%"></u></div>
+              <div><i>SD</i>Software development<u style="--w:34%"></u></div>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= METHOD ================= -->
+<section class="sec soft" id="method">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="label">The method</span>
+      <h2>Three products, <span class="dim">one habit.</span></h2>
+      <p class="lead">Automating an approval chain, preparing a survey dataset, teaching a cohort. They look unrelated, but they are the same move: start from how the work really happens, then turn it into something your team can run every day.</p>
+    </div>
+
+    <div class="pipe reveal">
+      <div class="pstep">
+        <span class="n">01</span>
+        <span class="glyph"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/></svg></span>
+        <h3>Capture</h3>
+        <p>Shadow the process, survey the site, open the spreadsheet your team actually uses. We start from what is true on the ground.</p>
+        <div class="who"><span style="--c:var(--ops-rgb)">Ops</span><span style="--c:var(--geo-rgb)">Geo</span></div>
+      </div>
+      <div class="pstep">
+        <span class="n">02</span>
+        <span class="glyph"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></span>
+        <h3>Structure</h3>
+        <p>Clean, check and organise it into databases, forms and GIS layers that other work can build on.</p>
+        <div class="who"><span style="--c:var(--ops-rgb)">Ops</span><span style="--c:var(--geo-rgb)">Geo</span></div>
+      </div>
+      <div class="pstep">
+        <span class="n">03</span>
+        <span class="glyph"><svg viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg></span>
+        <h3>Automate</h3>
+        <p>Hand the repeatable steps (approvals, reminders, reports, data checks) to rules your team can read and change.</p>
+        <div class="who"><span style="--c:var(--ops-rgb)">Ops</span><span style="--c:var(--geo-rgb)">Geo</span></div>
+      </div>
+      <div class="pstep">
+        <span class="n">04</span>
+        <span class="glyph"><svg viewBox="0 0 24 24"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4 20-7z"/></svg></span>
+        <h3>Deliver</h3>
+        <p>Apps, dashboards and datasets your team uses every day, plus the training to run them without us.</p>
+        <div class="who"><span style="--c:var(--ops-rgb)">Ops</span><span style="--c:var(--learn-rgb)">Learn</span></div>
+      </div>
+    </div>
+    <div class="pipe-out reveal"><i></i>Every engagement ends in software and data your team owns.</div>
+  </div>
+</section>
+
+<!-- ================= STATS ================= -->
+<section class="sec dark" aria-label="Katxel in numbers">
+  <div class="wrap">
+    <div class="sec-head reveal" style="margin-bottom:0">
+      <span class="label">Katxel in numbers</span>
+      <h2>A focused team. <span class="dim">Deep practice.</span></h2>
+    </div>
+    <div class="stats">
+      <div class="stat reveal"><div class="num" data-count="3">3</div><p>Products, built by one team</p></div>
+      <div class="stat reveal d1"><div class="num" data-count="10" data-suffix="+">10<span class="suf">+</span></div><p>Years of engineering practice</p></div>
+      <div class="stat reveal d2"><div class="num" data-count="6">6</div><p>Weeks to a working pilot</p></div>
+      <div class="stat reveal d3"><div class="num" data-count="100" data-suffix="%">100<span class="suf">%</span></div><p>Source code and data handed over</p></div>
+    </div>
   </div>
 </section>
 
 <!-- ================= WHY ================= -->
-<section class="hwhy" id="why">
+<section class="sec" id="why">
   <div class="wrap">
-    <div class="hhead hrv">
-      <span class="hk">Why Katxel</span>
-      <h2>Built differently, on purpose</h2>
-      <p>Four commitments that hold across every division.</p>
+    <div class="sec-head reveal">
+      <span class="label">Why Katxel</span>
+      <h2>Built differently, <span class="dim">on purpose.</span></h2>
+      <p class="lead">Four commitments that hold across every product.</p>
     </div>
-    <div class="hpillars">
-      <div class="hpillar hrv" style="color:var(--geo)"><h3>Engineering, not resale</h3><p>We build what we ship. No white-labelled platform with our name on the login screen.</p></div>
-      <div class="hpillar hrv hrv-d1" style="color:var(--ops)"><h3>Transparent by default</h3><p>Open methods and inspectable assumptions — trace any number we give you back to its source.</p></div>
-      <div class="hpillar hrv hrv-d2" style="color:var(--risk)"><h3>You own the output</h3><p>Data, models and source stay yours. No lock-in, no hostage licensing, clean handover on request.</p></div>
-      <div class="hpillar hrv hrv-d3" style="color:var(--learn)"><h3>One team across all four</h3><p>The people who model your flood risk can geocode your exposure and build the tool your team reads it in.</p></div>
+    <div class="princ">
+      <div class="pr reveal" style="--c:var(--ops-rgb)"><span class="ico"><svg viewBox="0 0 24 24"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg></span><h3>Engineering, not resale</h3><p>We build what we ship. No white-labelled platform with our name on the login screen.</p></div>
+      <div class="pr reveal d1" style="--c:var(--geo-rgb)"><span class="ico"><svg viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span><h3>Transparent by default</h3><p>Readable rules, documented data and open formats. Trace any number we give you back to its source.</p></div>
+      <div class="pr reveal d2" style="--c:var(--brand-rgb)"><span class="ico"><svg viewBox="0 0 24 24"><circle cx="7.5" cy="15.5" r="4.5"/><path d="m10.7 12.3 9.8-9.8M17 6l3 3M14 9l2 2"/></svg></span><h3>You own the output</h3><p>Data, workflows and source stay yours. No lock-in, and a clean handover whenever you ask.</p></div>
+      <div class="pr reveal d3" style="--c:var(--learn-rgb)"><span class="ico"><svg viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></span><h3>One team across all three</h3><p>The people who automate your approvals can map your field sites and train the staff who run both.</p></div>
     </div>
-  </div>
-</section>
-
-<!-- ================= INDUSTRIES ================= -->
-<section class="hinds">
-  <span class="hk">Industries served</span>
-  <div class="marquee">
-    <div class="track" id="t1"></div>
-    <div class="track rev" id="t2"></div>
   </div>
 </section>
 
 <!-- ================= ENGAGE ================= -->
-<section class="hengage" id="engage">
+<section class="sec soft" id="engage">
   <div class="wrap">
-    <div class="hhead hrv">
-      <span class="hk">How we engage</span>
-      <h2>Four steps, no surprises</h2>
-      <p>The same shape whether it is a survey campaign, an HRMS rollout, a national flood model, or a training cohort.</p>
+    <div class="sec-head reveal">
+      <span class="label">How we engage</span>
+      <h2>Four steps, <span class="dim">no surprises.</span></h2>
+      <p class="lead">The same shape whether it is a SaaS build, an approval workflow, a survey campaign or a training cohort.</p>
     </div>
-    <div class="rail" id="rail">
-      <svg viewBox="0 0 1200 34" preserveAspectRatio="none" aria-hidden="true">
-        <path class="rail-line" d="M8 17 H1192"/>
-        <path class="rail-fill" id="railFill" d="M8 17 H1192"/>
-      </svg>
-    </div>
-    <div class="hsteps">
-      <div class="hstep hrv"><span class="lab">Step one</span><h3>Scope</h3><p>A short discovery to pin down the actual question, the data you already hold, and what "done" looks like.</p></div>
-      <div class="hstep hrv hrv-d1"><span class="lab">Step two</span><h3>Pilot</h3><p>A bounded first slice — one district, one department, one peril — so you see real output before scaling.</p></div>
-      <div class="hstep hrv hrv-d2"><span class="lab">Step three</span><h3>Build</h3><p>Delivery in reviewable increments. You see working output throughout, not a single reveal at the end.</p></div>
-      <div class="hstep hrv hrv-d3"><span class="lab">Step four</span><h3>Handover</h3><p>Documentation, training, and source or data handover. Ongoing support if you want it, not because you are stuck.</p></div>
+    <div class="steps">
+      <div class="step reveal"><span class="label">Step 01</span><h3>Scope</h3><p>A short discovery to pin down the actual problem, the data and tools you already have, and what "done" looks like.</p></div>
+      <div class="step reveal d1"><span class="label">Step 02</span><h3>Pilot</h3><p>A bounded first slice (one workflow, one department, one survey block) so you see real output before scaling.</p></div>
+      <div class="step reveal d2"><span class="label">Step 03</span><h3>Build</h3><p>Delivery in reviewable increments. You see working output throughout, not a single reveal at the end.</p></div>
+      <div class="step reveal d3"><span class="label">Step 04</span><h3>Handover</h3><p>Documentation, training, and source or data handover. Ongoing support if you want it, not because you are stuck.</p></div>
     </div>
   </div>
 </section>
 
 <!-- ================= ABOUT ================= -->
-<section class="habout" id="about">
-  <div class="wrap">
-    <div class="hrv">
-      <span class="hk">About Katxel</span>
-      <h2>Resilience, made measurable</h2>
-      <p>Katxel pairs earth science with modern software engineering to give organisations a clear,
-         honest view of the ground they stand on — physically and operationally. One team in Delhi NCR,
-         working across India and abroad.</p>
+<section class="sec" id="about">
+  <div class="wrap about">
+    <div class="reveal">
+      <span class="label">About Katxel</span>
+      <h2 style="margin-top:16px">Operations, <span class="dim">made dependable.</span></h2>
+      <p class="lead">Katxel pairs modern software engineering with geospatial practice to give organisations software and data they can run their work on, and trains the people who keep it running. One team in Delhi NCR, working across India and abroad.</p>
     </div>
-    <div class="hmv">
-      <div class="hrv hrv-d1"><span class="k">Mission</span><p>To turn complex spatial, operational and hazard data into decisions our clients can defend.</p></div>
-      <div class="hrv hrv-d2"><span class="k">Vision</span><p>To be the engineering partner organisations call when the problem spans the map, the model and the software.</p></div>
+    <div class="mv">
+      <div class="reveal d1"><span class="label">Mission</span><p>To turn manual processes and raw field data into software and datasets our clients can rely on every day.</p></div>
+      <div class="reveal d2"><span class="label">Vision</span><p>To be the engineering partner organisations call when the work spans the process, the software and the map.</p></div>
     </div>
   </div>
 </section>
-<section class="hcontact" id="contact">
-  <canvas id="ctaCanvas" aria-hidden="true"></canvas>
-  <div class="wrap contact-grid">
-    <div class="reveal">
-      <span class="eyebrow">Get in touch</span>
-      <h2 class="section-title">Start a conversation</h2>
-      <p class="section-lead">Tell us what you're trying to work out. If it's not something we do, we'll say so and point you somewhere better.</p>
-      <div class="contact-info">
-        <div class="ci"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M4 7l8 6 8-6"/></svg></div><div><b>Email</b><a href="mailto:info.katxel@gmail.com"><span>info.katxel@gmail.com</span></a></div></div>
-        <div class="ci"><div class="ico" style="background:rgba(37,211,102,.14)"><svg viewBox="0 0 24 24" fill="#25D366" stroke="none"><path d="M.06 24l1.68-6.13A11.86 11.86 0 0 1 .15 11.9C.15 5.34 5.5 0 12.06 0a11.82 11.82 0 0 1 8.41 3.49 11.82 11.82 0 0 1 3.48 8.42c0 6.56-5.34 11.9-11.9 11.9a11.9 11.9 0 0 1-5.68-1.45L.06 24zM6.6 20.13c1.68 1 3.28 1.6 5.4 1.6 5.45 0 9.9-4.44 9.9-9.9 0-5.46-4.4-9.9-9.9-9.9-5.46 0-9.9 4.44-9.9 9.9 0 2.23.65 3.9 1.74 5.65l-1 3.62 3.76-.97zm11.39-5.55c-.07-.12-.27-.2-.57-.35-.3-.15-1.76-.87-2.03-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.64-2.05-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51l-.57-.01c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.49 0 1.47 1.07 2.89 1.22 3.09.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41z"/></svg></div><div><b>WhatsApp</b><a href="https://wa.me/919971673480" target="_blank" rel="noopener"><span>Message us on WhatsApp</span></a></div></div>
-        <div class="ci"><div class="ico"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div><div><b>Office</b><span>Delhi NCR, India · serving clients globally</span></div></div>
-      </div>
-    </div>
 
-    <form class="form reveal" data-endpoint="/api/contact" data-mailto="info.katxel@gmail.com" novalidate>
-      <input type="hidden" name="division" value="Katxel">
-      <div class="row2">
-        <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" type="text" placeholder="Your full name" required></div>
-        <div class="field"><label for="f-company">Company</label><input id="f-company" name="company" type="text" placeholder="Organization"></div>
+<!-- ================= CONTACT ================= -->
+<section class="cta" id="contact">
+  <div class="wrap">
+    <div class="cta-box">
+      <div>
+        <span class="label">Get in touch</span>
+        <h2>Start a conversation</h2>
+        <p class="lead">Tell us what you're trying to work out. If it's not something we do, we'll say so and point you somewhere better.</p>
+        <div class="cinfo">
+          <a class="ci" href="mailto:info.katxel@gmail.com"><span class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><span><b>Email</b><span>info.katxel@gmail.com</span></span></a>
+          <a class="ci" href="https://wa.me/919971673480" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20.5l1.8-5.2A8.5 8.5 0 1 1 21 11.5z"/></svg></span><span><b>WhatsApp</b><span>Message us on WhatsApp</span></span></a>
+          <div class="ci"><span class="ico"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span><span><b>Office</b><span>Delhi NCR, India · serving clients globally</span></span></div>
+        </div>
       </div>
-      <div class="row2">
-        <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" placeholder="you@company.com" required></div>
-        <div class="field"><label for="f-country">Country</label><input id="f-country" name="country" type="text" placeholder="Country"></div>
-      </div>
-      <div class="field"><label for="f-service">What do you need?</label>
-        <select id="f-service" name="service">
-          <option>Geospatial — survey, GIS, data processing</option>
-          <option>Software — HRMS, project planning, internal tools</option>
-          <option>Risk — catastrophe &amp; climate modelling</option>
-          <option>More than one of the above</option>
-          <option>Not sure yet</option>
-        </select>
-      </div>
-      <div class="field"><label for="f-msg">Message</label><textarea id="f-msg" name="message" placeholder="What are you trying to work out?" required></textarea></div>
-      <button class="btn btn-primary" type="submit">Send enquiry <span class="arrow">→</span></button>
-      <p class="form-status" role="status" aria-live="polite"></p>
-      <p class="form-note">We reply within one business day. No spam, ever.</p>
-    </form>
+
+      <form class="form" data-endpoint="/api/contact" data-mailto="info.katxel@gmail.com" novalidate>
+        <input type="hidden" name="division" value="Katxel">
+        <div class="row2">
+          <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" type="text" placeholder="Your full name" autocomplete="name" required></div>
+          <div class="field"><label for="f-company">Company</label><input id="f-company" name="company" type="text" placeholder="Organization" autocomplete="organization"></div>
+        </div>
+        <div class="row2">
+          <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" placeholder="you@company.com" autocomplete="email" required></div>
+          <div class="field"><label for="f-country">Country</label><input id="f-country" name="country" type="text" placeholder="Country" autocomplete="country-name"></div>
+        </div>
+        <div class="field"><label for="f-service">What do you need?</label>
+          <select id="f-service" name="service">
+            <option>Ops — SaaS, process automation, business software</option>
+            <option>Geo — GIS survey &amp; data preparation</option>
+            <option>Learn — training, internships, corporate cohorts</option>
+            <option>More than one of the above</option>
+            <option>Not sure yet</option>
+          </select>
+        </div>
+        <div class="field"><label for="f-msg">Message</label><textarea id="f-msg" name="message" placeholder="What are you trying to work out?" required></textarea></div>
+        <button class="btn btn-brand" type="submit">Send enquiry <span class="arw">→</span></button>
+        <p class="form-status" role="status" aria-live="polite"></p>
+        <p class="form-note">We reply within one business day. No spam, ever.</p>
+      </form>
+    </div>
   </div>
 </section>
 
@@ -305,38 +437,38 @@
   <svg viewBox="0 0 24 24" fill="#fff" stroke="none"><path d="M.06 24l1.68-6.13A11.86 11.86 0 0 1 .15 11.9C.15 5.34 5.5 0 12.06 0a11.82 11.82 0 0 1 8.41 3.49 11.82 11.82 0 0 1 3.48 8.42c0 6.56-5.34 11.9-11.9 11.9a11.9 11.9 0 0 1-5.68-1.45L.06 24zM6.6 20.13c1.68 1 3.28 1.6 5.4 1.6 5.45 0 9.9-4.44 9.9-9.9 0-5.46-4.4-9.9-9.9-9.9-5.46 0-9.9 4.44-9.9 9.9 0 2.23.65 3.9 1.74 5.65l-1 3.62 3.76-.97zm11.39-5.55c-.07-.12-.27-.2-.57-.35-.3-.15-1.76-.87-2.03-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.64-2.05-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51l-.57-.01c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.49 0 1.47 1.07 2.89 1.22 3.09.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41z"/></svg>
 </a>
 
-<!-- FOOTER -->
+<!-- ================= FOOTER ================= -->
 <footer>
   <div class="wrap">
     <div class="foot-grid">
       <div class="foot-brand">
-        <a href="/" class="logo"><svg class="mark" viewBox="0 0 128 128" role="img" aria-label="Katxel logo"><defs><linearGradient id="kgf" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#2563EB"/><stop offset="100%" stop-color="#06B6D4"/></linearGradient><mask id="kmf"><rect width="128" height="128" fill="black"/><polygon fill="white" points="64,8 20,32 20,96 64,120 108,96 108,32"/><line x1="-20" y1="85.54" x2="148" y2="-4.92" stroke="black" stroke-width="14" stroke-linecap="round"/><line x1="-20" y1="42.46" x2="148" y2="132.92" stroke="black" stroke-width="14" stroke-linecap="round"/></mask></defs><g mask="url(#kmf)"><polygon fill="url(#kgf)" points="64,8 20,32 20,96 64,120 108,96 108,32"/><polygon fill="none" stroke="#0EA5E9" stroke-width="3" points="64,8 20,32 20,96 64,120 108,96 108,32"/></g></svg>KATXEL</a>
-        <p>Geospatial data, business software, and catastrophe risk intelligence — engineered by one team.</p>
+        <a href="/" class="logo" aria-label="Katxel home"><svg class="mark" viewBox="0 0 128 128" aria-hidden="true"><defs><linearGradient id="kgf" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#2563EB"/><stop offset="100%" stop-color="#06B6D4"/></linearGradient><mask id="kmf"><rect width="128" height="128" fill="black"/><polygon fill="white" points="64,8 20,32 20,96 64,120 108,96 108,32"/><line x1="-20" y1="85.54" x2="148" y2="-4.92" stroke="black" stroke-width="14" stroke-linecap="round"/><line x1="-20" y1="42.46" x2="148" y2="132.92" stroke="black" stroke-width="14" stroke-linecap="round"/></mask></defs><g mask="url(#kmf)"><polygon fill="url(#kgf)" points="64,8 20,32 20,96 64,120 108,96 108,32"/></g></svg>KATXEL</a>
+        <p>SaaS, process automation, business software and GIS data, engineered by one team.</p>
       </div>
       <div class="foot-col">
-        <h4>Divisions</h4>
-        <a href="/geo">Katxel Geo</a><a href="/ops">Katxel Ops</a><a href="/risk">Katxel Risk</a><a href="/learn">Katxel Learn</a>
+        <h4>Products</h4>
+        <a href="/ops">Katxel Ops</a><a href="/geo">Katxel Geo</a><a href="/learn">Katxel Learn</a>
       </div>
       <div class="foot-col">
         <h4>Services</h4>
-        <a href="/geo#services">Survey &amp; GIS</a><a href="/ops#services">HRMS &amp; planning tools</a><a href="/risk#services">Hazard modelling</a><a href="/risk#services">Portfolio analytics</a>
+        <a href="/ops#solutions">SaaS &amp; custom apps</a><a href="/ops#automation">Process automation</a><a href="/ops#services">HRMS &amp; planning tools</a><a href="/geo#services">GIS survey &amp; data prep</a>
       </div>
       <div class="foot-col">
         <h4>Company</h4>
-        <a href="#about">About</a><a href="#engage">How we engage</a><a href="#contact">Contact</a>
+        <a href="#about">About</a><a href="#engage">How we engage</a><a href="/learn#apply-internship">Internships</a><a href="#contact">Contact</a>
       </div>
     </div>
     <div class="foot-bottom">
       <span>© <span data-year>2026</span> Katxel. All rights reserved · katxel.in</span>
       <div class="socials">
         <a href="https://wa.me/919971673480" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20.5l1.8-5.2A8.5 8.5 0 1 1 21 11.5z"/></svg></a>
-        <a href="mailto:info.katxel@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M4 7l8 6 8-6"/></svg></a>
+        <a href="mailto:info.katxel@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
       </div>
     </div>
   </div>
 </footer>
 
-<script src="assets/site.js?v=2026-10-21.2" defer></script>
-<script src="assets/home.js?v=2026-10-21.2" defer></script>
+<script src="assets/site.js?v=2026-12-05b" defer></script>
+<script src="assets/home.js?v=2026-12-05b" defer></script>
 </body>
 </html>

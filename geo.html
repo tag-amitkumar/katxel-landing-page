@@ -3,20 +3,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Katxel Geo — GIS, Survey &amp; Geospatial Data Processing</title>
-<meta name="description" content="Topographic and drone survey, LiDAR and photogrammetry, field data collection, remote sensing, and GIS data processing. Katxel Geo turns raw capture into analysis-ready spatial layers.">
+<title>Katxel Geo — GIS Survey &amp; Data Preparation</title>
+<meta name="description" content="Topographic, cadastral and drone survey, field data collection, and GIS data preparation: digitisation, cleaning, QC, reprojection, geocoding and geodatabase build. Katxel Geo turns raw capture and legacy files into layers ready for analysis.">
 <link rel="canonical" href="https://katxel.in/geo">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Katxel">
 <meta property="og:url" content="https://katxel.in/geo">
-<meta property="og:title" content="Katxel Geo — GIS, Survey & Geospatial Data Processing">
-<meta property="og:description" content="Survey, capture, and processing that turns terrain into decision-ready layers.">
+<meta property="og:title" content="Katxel Geo — GIS Survey & Data Preparation">
+<meta property="og:description" content="GIS survey and data preparation: from field capture, scanned maps and messy legacy files to clean, documented layers ready for analysis.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=2026-10-21.2">
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css?v=2026-12-05b">
 <script>document.documentElement.classList.add('anim')</script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Service","serviceType":"Geospatial data services","name":"Katxel Geo",
@@ -31,37 +31,37 @@
 <!-- NAV -->
 <header class="nav">
   <div class="wrap nav-inner">
-    <a href="/" class="logo" aria-label="Katxel Geo home">
-      <svg class="mark" viewBox="0 0 128 128" role="img" aria-label="Katxel logo" xmlns="http://www.w3.org/2000/svg">
+    <a href="/" class="logo" aria-label="Katxel home">
+      <svg class="mark" viewBox="0 0 128 128" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
         <defs>
           <linearGradient id="kg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#2563EB"/><stop offset="100%" stop-color="#06B6D4"/></linearGradient>
           <mask id="km"><rect width="128" height="128" fill="black"/><polygon fill="white" points="64,8 20,32 20,96 64,120 108,96 108,32"/><line x1="-20" y1="85.54" x2="148" y2="-4.92" stroke="black" stroke-width="14" stroke-linecap="round"/><line x1="-20" y1="42.46" x2="148" y2="132.92" stroke="black" stroke-width="14" stroke-linecap="round"/></mask>
         </defs>
-        <g mask="url(#km)"><polygon fill="url(#kg)" points="64,8 20,32 20,96 64,120 108,96 108,32"/><polygon fill="none" stroke="#0EA5E9" stroke-width="3" points="64,8 20,32 20,96 64,120 108,96 108,32"/></g>
+        <g mask="url(#km)"><polygon fill="url(#kg)" points="64,8 20,32 20,96 64,120 108,96 108,32"/></g>
       </svg>
       KATXEL<span class="div-sep">/</span><span class="div-name">Geo</span>
     </a>
     <nav class="nav-links" id="navLinks" aria-label="Primary">
       <div class="dd" data-open="false">
-        <button type="button" aria-expanded="false" aria-haspopup="true">Divisions
+        <button type="button" aria-expanded="false" aria-haspopup="true">Products
           <svg class="caret" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </button>
         <div class="dd-panel">
-          <a class="dd-item" href="/geo" aria-current="page"><i class="di-dot" style="background:var(--geo)"></i><span><b>Katxel Geo</b><span>GIS, survey, data collection &amp; processing</span></span></a>
-          <a class="dd-item" href="/ops"><i class="di-dot" style="background:var(--ops)"></i><span><b>Katxel Ops</b><span>HRMS, project planning &amp; internal tools</span></span></a>
-          <a class="dd-item" href="/risk"><i class="di-dot" style="background:var(--risk)"></i><span><b>Katxel Risk</b><span>Catastrophe &amp; climate risk modelling</span></span></a>
-          <a class="dd-item" href="/learn"><i class="di-dot" style="background:var(--learn)"></i><span><b>Katxel Learn</b><span>IT &amp; GIS training, internships &amp; placement</span></span></a>
+          <a class="dd-item" href="/ops" style="--c:var(--ops-rgb)"><span class="dd-ico"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg></span><span><b>Katxel Ops</b><small>SaaS, process automation &amp; business software</small></span></a>
+          <a class="dd-item" href="/geo" aria-current="page" style="--c:var(--geo-rgb)"><span class="dd-ico"><svg viewBox="0 0 24 24"><path d="M12 2 2 7l10 5 10-5-10-5z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg></span><span><b>Katxel Geo</b><small>GIS survey &amp; data preparation</small></span></a>
+          <a class="dd-item" href="/learn" style="--c:var(--learn-rgb)"><span class="dd-ico"><svg viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></span><span><b>Katxel Learn</b><small>IT &amp; GIS training, internships &amp; placement</small></span></a>
         </div>
       </div>
       <a href="#services">Services</a>
+      <a href="#data-prep">Data preparation</a>
       <a href="#pipeline">Pipeline</a>
       <a href="#process">How we work</a>
-      <a href="#stack">Stack</a>
+      <a href="#faq">FAQ</a>
       <a href="#contact" class="only-mobile">Contact</a>
     </nav>
     <div class="nav-cta">
-      <a href="#contact" class="btn btn-ghost">Talk to us</a>
-      <a href="#contact" class="btn btn-primary">Request a quote</a>
+      <a href="#contact" class="btn btn-sm btn-line">Talk to us</a>
+      <a href="#contact" class="btn btn-sm btn-dark">Request a quote</a>
       <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Menu"><span></span><span></span><span></span></button>
     </div>
   </div>
@@ -71,20 +71,51 @@
 
 <!-- HERO -->
 <section class="hero" id="top">
-  <canvas class="hero-canvas" id="heroCanvas" aria-hidden="true"></canvas>
-  <div class="hero-scrim" aria-hidden="true"></div>
   <div class="wrap hero-inner">
     <div class="hero-copy">
-      <span class="eyebrow">Katxel Geo · geospatial data services</span>
+      <span class="eyebrow">Katxel Geo · GIS survey &amp; data preparation</span>
       <h1>From the field to a <span class="hl">layer you can build on</span></h1>
-      <p class="sub">Topographic and drone survey, LiDAR and photogrammetry, field data collection, remote sensing, and the processing pipeline that turns all of it into clean, projected, analysis-ready GIS.</p>
+      <p class="sub">Topographic, cadastral and drone survey, field data collection, and the data preparation that turns raw capture, scanned maps and messy legacy files into clean, projected GIS layers ready for analysis.</p>
       <div class="hero-cta">
         <a href="#contact" class="btn btn-primary">Request a quote <span class="arrow">→</span></a>
-        <a href="#pipeline" class="btn btn-ghost">See the pipeline</a>
+        <a href="#data-prep" class="btn btn-ghost">See data preparation</a>
       </div>
       <div class="hero-tags">
-        <span>DGPS</span><span>UAV / LiDAR</span><span>PHOTOGRAMMETRY</span><span>REMOTE SENSING</span><span>WEB GIS</span>
+        <span>DGPS</span><span>UAV / LIDAR</span><span>DIGITISATION</span><span>DATA CLEANING</span><span>QC</span><span>GEODATABASE</span>
       </div>
+    </div>
+    <div class="hero-vis" aria-hidden="true">
+      <div class="win">
+        <div class="win-bar"><div class="dots"><i></i><i></i><i></i></div><span class="crumb">katxel / geo / <b>survey-block-7</b></span><span class="tag">EPSG:32644</span></div>
+        <div class="wv">
+          <div class="wv-main">
+            <svg viewBox="0 0 400 320" preserveAspectRatio="xMidYMid slice">
+              <g fill="none" stroke="#C9D6D1" stroke-width="1"><path d="M-10 40 C 80 10, 170 30, 250 8 S 360 0, 410 20"/><path d="M-10 310 C 90 290, 200 318, 300 300 S 380 296, 410 304"/></g>
+              <path d="M-10 286 C 60 266, 120 304, 200 290 S 330 262, 410 292" fill="none" stroke="#8BBBE3" stroke-width="7" stroke-linecap="round"/>
+              <path d="M-10 150 L 120 140 L 410 116" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+              <g fill="none" stroke="#00A890">
+                <path stroke-opacity=".22" d="M60 232 C 48 120, 170 48, 272 70 S 404 160, 352 242 S 118 322, 60 232 Z"/>
+                <path stroke-opacity=".34" d="M100 222 C 94 140, 182 94, 262 106 S 362 172, 326 226 S 140 282, 100 222 Z"/>
+                <path stroke-opacity=".5" d="M140 212 C 140 160, 196 134, 252 142 S 322 182, 302 216 S 166 246, 140 212 Z"/>
+                <path stroke-opacity=".72" stroke-width="1.4" d="M180 202 C 182 178, 212 168, 242 172 S 282 192, 270 206 S 192 220, 180 202 Z"/>
+              </g>
+              <g fill="#0A0D14" fill-opacity=".72"><rect x="34" y="166" width="22" height="16" rx="2"/><rect x="62" y="172" width="16" height="13" rx="2"/><rect x="40" y="190" width="28" height="18" rx="2"/><rect x="84" y="186" width="18" height="14" rx="2"/></g>
+              <path d="M40 64 L 150 42 L 292 124 L 372 74" fill="none" stroke="#0A0D14" stroke-opacity=".45" stroke-width="1.2" stroke-dasharray="3 4"/>
+              <g fill="#fff" stroke="#0A0D14" stroke-width="1.5"><path d="M40 57 l7 12 h-14 z"/><path d="M150 35 l7 12 h-14 z"/><path d="M292 117 l7 12 h-14 z"/><path d="M372 67 l7 12 h-14 z"/></g>
+              <g fill="#00A890"><circle cx="210" cy="96" r="3.5"/><circle cx="118" cy="252" r="3.5"/><circle cx="330" cy="196" r="3.5"/><circle cx="236" cy="246" r="3.5"/><circle cx="96" cy="110" r="3.5"/><circle cx="312" cy="40" r="3.5"/><circle cx="178" cy="160" r="3.5"/></g>
+              <g font-family="JetBrains Mono, monospace" font-size="9.5" fill="#5F6878"><text x="302" y="146">GCP-03</text><text x="356" y="96">GCP-04</text></g>
+            </svg>
+            <div class="wv-tools"><span class="on">Contours</span><span>GCPs</span><span>Ortho</span></div>
+          </div>
+          <div class="wv-side">
+            <div class="wv-card"><div class="k">Stage <span class="wv-chip">3 / 4</span></div><div class="v">Classified</div></div>
+            <div class="wv-card"><div class="k">Typical GSD</div><div class="v big">2–5<small>cm</small></div></div>
+            <div class="wv-card"><div class="k">Delivery</div><div class="v">GeoPackage · PostGIS</div></div>
+            <div class="wv-card"><div class="k">QC <span class="wv-chip">Passed</span></div><div class="v">Topology + attribute rules</div></div>
+          </div>
+        </div>
+      </div>
+      <p class="win-cap">Illustrative preview of a Katxel Geo deliverable, not client data.</p>
     </div>
   </div>
 </section>
@@ -93,7 +124,7 @@
 <section class="stats">
   <div class="wrap stats-grid">
     <div class="stat"><div class="num" data-count="5" data-suffix=" cm">0<span class="suf"> cm</span></div><div class="lab">Achievable survey accuracy</div></div>
-    <div class="stat"><div class="num" data-count="6" data-suffix="">0</div><div class="lab">Capture &amp; processing services</div></div>
+    <div class="stat"><div class="num" data-count="9" data-suffix="">0</div><div class="lab">Survey, data &amp; GIS services</div></div>
     <div class="stat"><div class="num" data-count="10" data-suffix="+">0<span class="suf">+</span></div><div class="lab">Years in spatial engineering</div></div>
     <div class="stat"><div class="num" data-count="100" data-suffix="%">0<span class="suf">%</span></div><div class="lab">Open formats on delivery</div></div>
   </div>
@@ -103,60 +134,120 @@
 <section class="pad" id="services">
   <div class="wrap center reveal">
     <span class="eyebrow">What we do</span>
-    <h2 class="section-title">Capture, process, deliver</h2>
+    <h2 class="section-title">Survey, prepare, deliver</h2>
     <p class="section-lead">Engage us for the whole chain or for the one link you're missing. Every output ships in open, portable formats.</p>
   </div>
   <div class="wrap">
-    <div class="grid-3 stagger">
-
+    <div class="fam reveal">Survey &amp; capture</div>
+    <div class="grid-3 stagger" style="margin-top:0">
       <div class="card">
         <div class="cvis"><img src="assets/cards/survey.svg" alt="" loading="lazy" decoding="async" width="560" height="240"></div>
         <h3>Topographic &amp; cadastral survey</h3>
         <p>DGPS, total station, and level surveys for boundaries, contours, and detailed site plans — with control networks you can re-occupy later.</p>
         <span class="more">Ground control →</span>
       </div>
-
       <div class="card">
         <div class="cvis"><img src="assets/cards/drone.svg" alt="" loading="lazy" decoding="async" width="560" height="240"></div>
         <h3>Drone survey &amp; photogrammetry</h3>
         <p>UAV flight planning and capture through to orthomosaics, dense point clouds, DSM/DTM, and volumetric computation.</p>
         <span class="more">Ortho · DSM · DTM →</span>
       </div>
-
       <div class="card">
         <div class="cvis"><img src="assets/cards/field-forms.svg" alt="" loading="lazy" decoding="async" width="560" height="240"></div>
         <h3>Field data collection</h3>
         <p>Mobile form design, offline-capable capture, asset inventories, and ground truthing — with validation applied at the point of entry, not after.</p>
         <span class="more">Offline-first forms →</span>
       </div>
-
+    </div>
+    <div class="fam reveal">Data preparation</div>
+    <div class="grid-3 stagger" style="margin-top:0">
+      <div class="card">
+        <div class="cvis"><img src="assets/cards/digitize.svg" alt="" loading="lazy" decoding="async" width="560" height="240"></div>
+        <h3>Digitisation &amp; vectorisation</h3>
+        <p>Scanned maps, cadastral sheets and CAD drawings georeferenced and traced into clean vector layers, with attributes captured as we go.</p>
+        <span class="more">Raster → vector →</span>
+      </div>
+      <div class="card">
+        <div class="cvis"><img src="assets/cards/dataprep.svg" alt="" loading="lazy" decoding="async" width="560" height="240"></div>
+        <h3>Data cleaning, QC &amp; conversion</h3>
+        <p>Mixed projections, broken geometry and inconsistent attributes fixed and checked against agreed rules, then converted to the formats your team uses.</p>
+        <span class="more">Topology · schema · CRS →</span>
+      </div>
+      <div class="card">
+        <div class="cvis"><img src="assets/cards/geodatabase.svg" alt="" loading="lazy" decoding="async" width="560" height="240"></div>
+        <h3>Geodatabase build &amp; geocoding</h3>
+        <p>Addresses geocoded, layers merged and loaded into a properly indexed spatial database, instead of a folder of shapefiles.</p>
+        <span class="more">PostGIS delivery →</span>
+      </div>
+    </div>
+    <div class="fam reveal">Analysis &amp; delivery</div>
+    <div class="grid-3 stagger" style="margin-top:0">
       <div class="card">
         <div class="cvis"><img src="assets/cards/remote-sensing.svg" alt="" loading="lazy" decoding="async" width="560" height="240"></div>
         <h3>Remote sensing &amp; image analysis</h3>
         <p>Multispectral and SAR analysis, land-use and land-cover classification, change detection, and time-series monitoring at scale.</p>
         <span class="more">LULC · change detection →</span>
       </div>
-
       <div class="card">
-        <div class="cvis"><img src="assets/cards/geodatabase.svg" alt="" loading="lazy" decoding="async" width="560" height="240"></div>
-        <h3>Data processing &amp; GIS build</h3>
-        <p>Cleaning, projection and datum handling, topology repair, geocoding, and a properly indexed spatial database instead of a folder of shapefiles.</p>
-        <span class="more">PostGIS delivery →</span>
+        <div class="cvis"><img src="assets/cards/spatial.svg" alt="" loading="lazy" decoding="async" width="560" height="240"></div>
+        <h3>Spatial analysis</h3>
+        <p>Buffers, overlays, site suitability, network and catchment analysis, scripted so the result can be re-run on next year's data.</p>
+        <span class="more">Repeatable by design →</span>
       </div>
-
       <div class="card">
         <div class="cvis"><img src="assets/cards/webmap.svg" alt="" loading="lazy" decoding="async" width="560" height="240"></div>
         <h3>Cartography &amp; web GIS</h3>
         <p>Print-ready map series and interactive web viewers with switchable layers, so the people who need the data don't need a GIS licence to read it.</p>
         <span class="more">Tiles &amp; viewers →</span>
       </div>
+    </div>
+  </div>
+</section>
 
+<!-- DATA PREPARATION -->
+<section class="pad soft" id="data-prep">
+  <div class="wrap center reveal">
+    <span class="eyebrow">Data preparation</span>
+    <h2 class="section-title">The unglamorous 80% of every GIS project</h2>
+    <p class="section-lead">Most GIS work stalls on the data, not the analysis. Send what you have, in whatever state it is in, and get back one clean, documented dataset.</p>
+  </div>
+  <div class="wrap">
+    <div class="ba reveal">
+      <div class="ba-col src">
+        <h3>What you send <span class="tag">AS IS</span></h3>
+        <p>Whatever exists today, in any mix of formats and coordinate systems.</p>
+        <ol class="ba-list">
+            <li>Scanned or paper maps and cadastral sheets<em>PDF · TIFF</em></li>
+            <li>CAD drawings from engineers and architects<em>DWG · DXF</em></li>
+            <li>Spreadsheets of addresses or coordinates<em>XLSX · CSV</em></li>
+            <li>Old shapefiles in mixed projections<em>SHP · KML</em></li>
+            <li>Drone, satellite and field survey output<em>TIFF · LAS</em></li>
+            <li>Field forms and GPS logs<em>CSV · GPX</em></li>
+        </ol>
+      </div>
+      <div class="ba-arrow" aria-hidden="true"><span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+      <div class="ba-col after">
+        <h3>What you get back <span class="tag">READY FOR ANALYSIS</span></h3>
+        <p>One dataset that loads cleanly and that other work can build on.</p>
+        <ol class="ba-list">
+            <li>One documented coordinate reference system<em>CRS</em></li>
+            <li>Valid geometry: no gaps, overlaps or slivers<em>topology</em></li>
+            <li>Attributes standardised to an agreed schema<em>schema</em></li>
+            <li>Addresses geocoded, with a match-quality score<em>geocode</em></li>
+            <li>Metadata and a QC report with every delivery<em>QC</em></li>
+            <li>Delivered in the format your team uses<em>GPKG · PostGIS</em></li>
+        </ol>
+      </div>
+    </div>
+    <p class="pills-label reveal">Every dataset goes through</p>
+    <div class="pills reveal">
+      <span>1 · Audit what you have</span><span>2 · Agree the schema &amp; CRS</span><span>3 · Georeference</span><span>4 · Digitise</span><span>5 · Clean &amp; validate</span><span>6 · Attribute &amp; geocode</span><span>7 · QC report</span><span>8 · Deliver &amp; document</span>
     </div>
   </div>
 </section>
 
 <!-- PIPELINE SHOWCASE -->
-<section class="pad soft" id="pipeline">
+<section class="pad" id="pipeline">
   <div class="wrap center reveal">
     <span class="eyebrow">The pipeline</span>
     <h2 class="section-title">Four stages, one chain of custody</h2>
@@ -301,7 +392,7 @@
 </section>
 
 <!-- PROCESS -->
-<section class="pad" id="process">
+<section class="pad soft" id="process">
   <div class="wrap center reveal">
     <span class="eyebrow">How we work</span>
     <h2 class="section-title">Predictable from quote to handover</h2>
@@ -333,31 +424,49 @@
   </div>
 </section>
 
+<!-- FAQ -->
+<section class="pad" id="faq">
+  <div class="wrap center reveal">
+    <span class="eyebrow">FAQ</span>
+    <h2 class="section-title">Questions we get asked first</h2>
+  </div>
+  <div class="wrap">
+    <div class="faq reveal">
+      <details><summary>What accuracy can you achieve?</summary><p>Down to about 5 cm with DGPS and ground control, depending on the method, the site and the equipment. We agree the accuracy specification in writing before mobilisation, and you get an accuracy statement with the data.</p></details>
+      <details><summary>Can you work with data we already have?</summary><p>Yes, and often that is the whole job. Scanned maps, CAD files, spreadsheets and old shapefiles are digitised, cleaned, reprojected and merged into one documented dataset.</p></details>
+      <details><summary>Which formats do you deliver?</summary><p>Open formats with a documented coordinate reference system and metadata: GeoPackage, PostGIS, shapefile, GeoTIFF and others, plus QGIS or ArcGIS project files with styling and layer trees intact.</p></details>
+      <details><summary>Do you work outside Delhi NCR?</summary><p>Yes. The team is based in Delhi NCR and works on projects across India and abroad. Data preparation, digitisation and remote sensing can be delivered entirely remotely.</p></details>
+      <details><summary>How do you price a survey or a data job?</summary><p>By site extent, accuracy, terrain and deadline for a survey, and by volume and condition of the source data for preparation work. Send those, or a sample, and we come back with scope, price and a realistic date.</p></details>
+      <details><summary>Can people without GIS software use the data?</summary><p>Yes. We can publish layers to a simple web viewer, so colleagues can browse them in a browser without a GIS licence.</p></details>
+    </div>
+  </div>
+</section>
+
 <!-- CROSS-LINKS -->
-<section class="pad-sm dark">
+<section class="pad-sm soft">
   <div class="wrap center reveal">
     <span class="eyebrow">Also from Katxel</span>
-    <h2 class="section-title on-dark">The other three divisions</h2>
+    <h2 class="section-title">The other two products</h2>
   </div>
   <div class="wrap">
     <div class="cross stagger">
-      <a class="cross-card" href="/ops"><i class="cdot" style="background:var(--ops)"></i><span><b>Katxel Ops</b><span>HRMS, project planning and internal tools</span></span><span class="arrow">→</span></a>
-      <a class="cross-card" href="/risk"><i class="cdot" style="background:var(--risk)"></i><span><b>Katxel Risk</b><span>Catastrophe and climate risk modelling</span></span><span class="arrow">→</span></a>
+      <a class="cross-card" href="/ops"><i class="cdot" style="background:var(--ops)"></i><span><b>Katxel Ops</b><span>SaaS, process automation and business software</span></span><span class="arrow">→</span></a>
       <a class="cross-card" href="/learn"><i class="cdot" style="background:var(--learn)"></i><span><b>Katxel Learn</b><span>IT and GIS training, internships and placement</span></span><span class="arrow">→</span></a>
     </div>
   </div>
 </section>
 
 <!-- CONTACT -->
-<section class="pad" id="contact">
-  <div class="wrap contact-grid">
+<section class="cta" id="contact">
+  <div class="wrap">
+  <div class="cta-box contact-grid">
     <div class="reveal">
       <span class="eyebrow">Get in touch</span>
-      <h2 class="section-title">Request a survey quote</h2>
-      <p class="section-lead">Send us the site extent, the accuracy you need, and your deadline. We'll come back with scope, price, and a realistic date.</p>
+      <h2 class="section-title">Request a survey or data quote</h2>
+      <p class="section-lead">Send us the site extent, the accuracy you need and your deadline, or a sample of the data you want prepared. We'll come back with scope, price and a realistic date.</p>
       <div class="contact-info">
-        <div class="ci"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M4 7l8 6 8-6"/></svg></div><div><b>Email</b><a href="mailto:info.katxel@gmail.com"><span>info.katxel@gmail.com</span></a></div></div>
-        <div class="ci"><div class="ico" style="background:rgba(37,211,102,.14)"><svg viewBox="0 0 24 24" fill="#25D366" stroke="none"><path d="M.06 24l1.68-6.13A11.86 11.86 0 0 1 .15 11.9C.15 5.34 5.5 0 12.06 0a11.82 11.82 0 0 1 8.41 3.49 11.82 11.82 0 0 1 3.48 8.42c0 6.56-5.34 11.9-11.9 11.9a11.9 11.9 0 0 1-5.68-1.45L.06 24zM6.6 20.13c1.68 1 3.28 1.6 5.4 1.6 5.45 0 9.9-4.44 9.9-9.9 0-5.46-4.4-9.9-9.9-9.9-5.46 0-9.9 4.44-9.9 9.9 0 2.23.65 3.9 1.74 5.65l-1 3.62 3.76-.97z"/></svg></div><div><b>WhatsApp</b><a href="https://wa.me/919971673480" target="_blank" rel="noopener"><span>Message us on WhatsApp</span></a></div></div>
+        <div class="ci"><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></div><div><b>Email</b><a href="mailto:info.katxel@gmail.com"><span>info.katxel@gmail.com</span></a></div></div>
+        <div class="ci"><div class="ico"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20.5l1.8-5.2A8.5 8.5 0 1 1 21 11.5z"/></svg></div><div><b>WhatsApp</b><a href="https://wa.me/919971673480" target="_blank" rel="noopener"><span>Message us on WhatsApp</span></a></div></div>
         <div class="ci"><div class="ico"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div><div><b>Office</b><span>Delhi NCR, India · projects across India and abroad</span></div></div>
       </div>
     </div>
@@ -377,16 +486,21 @@
           <option>Topographic &amp; cadastral survey</option>
           <option>Drone survey &amp; photogrammetry</option>
           <option>Field data collection</option>
+          <option>Digitisation &amp; vectorisation</option>
+          <option>Data cleaning, QC &amp; conversion</option>
+          <option>Geodatabase build &amp; geocoding</option>
           <option>Remote sensing &amp; image analysis</option>
-          <option>Data processing &amp; GIS build</option>
+          <option>Spatial analysis</option>
           <option>Cartography &amp; web GIS</option>
+          <option>Not sure yet</option>
         </select>
       </div>
-      <div class="field"><label for="f-msg">Site &amp; requirement</label><textarea id="f-msg" name="message" placeholder="Location, approximate area, accuracy needed, deadline" required></textarea></div>
+      <div class="field"><label for="f-msg">Site, data &amp; requirement</label><textarea id="f-msg" name="message" placeholder="Location and area, accuracy needed, the data you have, deadline" required></textarea></div>
       <button class="btn btn-primary" type="submit">Send enquiry <span class="arrow">→</span></button>
       <p class="form-status" role="status" aria-live="polite"></p>
       <p class="form-note">We reply within one business day. No spam, ever.</p>
     </form>
+  </div>
   </div>
 </section>
 
@@ -401,15 +515,15 @@
     <div class="foot-grid">
       <div class="foot-brand">
         <a href="/" class="logo"><svg class="mark" viewBox="0 0 128 128" role="img" aria-label="Katxel logo"><defs><linearGradient id="kgf" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#2563EB"/><stop offset="100%" stop-color="#06B6D4"/></linearGradient><mask id="kmf"><rect width="128" height="128" fill="black"/><polygon fill="white" points="64,8 20,32 20,96 64,120 108,96 108,32"/><line x1="-20" y1="85.54" x2="148" y2="-4.92" stroke="black" stroke-width="14" stroke-linecap="round"/><line x1="-20" y1="42.46" x2="148" y2="132.92" stroke="black" stroke-width="14" stroke-linecap="round"/></mask></defs><g mask="url(#kmf)"><polygon fill="url(#kgf)" points="64,8 20,32 20,96 64,120 108,96 108,32"/><polygon fill="none" stroke="#0EA5E9" stroke-width="3" points="64,8 20,32 20,96 64,120 108,96 108,32"/></g></svg>KATXEL</a>
-        <p>Geospatial data, business software, and catastrophe risk intelligence — engineered by one team.</p>
+        <p>SaaS, process automation, business software and GIS data, engineered by one team.</p>
       </div>
       <div class="foot-col">
-        <h4>Divisions</h4>
-        <a href="/geo">Katxel Geo</a><a href="/ops">Katxel Ops</a><a href="/risk">Katxel Risk</a><a href="/learn">Katxel Learn</a>
+        <h4>Products</h4>
+        <a href="/ops">Katxel Ops</a><a href="/geo">Katxel Geo</a><a href="/learn">Katxel Learn</a>
       </div>
       <div class="foot-col">
         <h4>Geo services</h4>
-        <a href="#services">Survey</a><a href="#services">Drone &amp; LiDAR</a><a href="#services">Remote sensing</a><a href="#services">Web GIS</a>
+        <a href="#services">Survey &amp; capture</a><a href="#data-prep">Data preparation</a><a href="#services">Remote sensing</a><a href="#services">Web GIS</a><a href="#faq">FAQ</a>
       </div>
       <div class="foot-col">
         <h4>Company</h4>
@@ -426,8 +540,7 @@
   </div>
 </footer>
 
-<script src="assets/site.js?v=2026-10-21.2" defer></script>
-<script src="assets/hero-lenses.js?v=2026-10-21.2" defer></script>
+<script src="assets/site.js?v=2026-12-05b" defer></script>
 <script>
 /* ---- pipeline stage switcher ---- */
 document.addEventListener('DOMContentLoaded', function () {
