@@ -27,9 +27,11 @@ api/              Vercel functions that email form submissions (see Forms and em
   _lib/mail.js      shared SMTP / template helpers (not a function itself)
 package.json      the one dependency of api/ (nodemailer); Vercel installs it
   home.css          Homepage-only, self-contained (index.html does not load site.css)
-  home.js           Homepage-only: seamless industries strip
+  home.js           Homepage-only: seamless industries and product logo strips
   favicon.svg       Browser tab icon
   cards/            One illustration per service/track card — see below
+  logos/            Client logos (homepage "Trusted by") and product logos
+                    (homepage "Products built by Katxel" strip, under the clients) — see below
 
 ```
 
@@ -92,6 +94,28 @@ field — and the division accent comes from the dark gradient behind it, so the
 file works on any page (`remote-sensing.svg` and `drone.svg` are each used on
 two). To swap one for a photograph, just point the `<img src>` at your image;
 it is object-fit cover at 560x240, so a wide crop works best.
+
+### Client and product logos
+
+The homepage hero shows a "Trusted by our clients" row, and right under it a
+moving strip lists the products Katxel has built. Neither links anywhere. The logo
+files in `assets/logos/` came from each site:
+
+| File | Shown as | Source |
+|---|---|---|
+| `resonanz-career.png` | Resonanz Career (client) | resonanzcareer.com |
+| `movewing-logistics.png` | MoveWing Logistics (client) | movewinglogistics.com |
+| `sendwave.svg` | Send-Wave | send-wave.com |
+| `mystiq.svg` | MyStiq | mystiq.world |
+| `myclinic.png` | MyClinic — Paperless Clinic | medical.katxel.in |
+| `lekha.png` | Lekha | lekha.katxel.in (its SVG icon, rendered to PNG) |
+| `transport-management.png` | Transport Management | the "MW" emblem cropped from the MoveWing logo |
+
+To add a client, copy one `<li class="client">` in the hero of `index.html`. To
+add a product, copy one `<li class="pm-item">` in the hero's `.built` block; use
+`pm-logo fill` for a logo that is already a coloured square tile and
+`pm-logo wide` for a wide one. `home.js` repeats the list to make the loop
+seamless, and with reduced motion the strip shows the list once, wrapped.
 
 ### Adding a page
 
