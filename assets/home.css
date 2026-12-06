@@ -215,24 +215,25 @@ h3{font-size:19px;letter-spacing:-.02em;line-height:1.3}
 .client em{font-style:normal;font-size:13px;color:var(--muted)}
 
 /* ---------- products built by Katxel (moving logo strip, right under the clients) ---------- */
-.built{margin:34px auto 0;display:flex;flex-direction:column;align-items:center;gap:16px}
-.built .marquee{flex:none;width:100%;max-width:540px}   /* about as wide as the client cards above */
-.pm-track{display:flex;align-items:center;width:max-content;list-style:none;margin:0;padding:4px 0}
+/* Slim on purpose: 40px-tall tiles (30px logo) so the hero keeps its vertical space. */
+.built{margin:26px auto 0;display:flex;flex-direction:column;align-items:center;gap:12px}
+.built .marquee{flex:none;width:100%}
+.pm-track{display:flex;align-items:center;width:max-content;list-style:none;margin:0;padding:3px 0}
 .pm-track.is-looping{animation:pmarq 34s linear infinite}   /* home.js repeats the set 4x; one set = 25% */
 .marquee:hover .pm-track{animation-play-state:paused}
-.pm-item{display:flex;align-items:center;gap:12px;margin-right:14px;padding:8px 22px 8px 8px;background:#fff;
-  border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow-1);white-space:nowrap}
-.pm-logo{display:grid;place-items:center;flex:none;width:44px;height:44px;border-radius:11px;background:var(--bg-2);
+.pm-item{display:flex;align-items:center;gap:10px;margin-right:12px;padding:4px 16px 4px 4px;background:#fff;
+  border:1px solid var(--line);border-radius:11px;box-shadow:var(--shadow-1);white-space:nowrap}
+.pm-logo{display:grid;place-items:center;flex:none;width:30px;height:30px;border-radius:8px;background:var(--bg-2);
   border:1px solid var(--line);overflow:hidden}
-.pm-logo img{width:30px;height:30px;object-fit:contain}
+.pm-logo img{width:20px;height:20px;object-fit:contain}
 .pm-logo.fill{background:none;border:0}
-.pm-logo.fill img{width:44px;height:44px;border-radius:11px}
-.pm-logo.wide{width:auto;padding:0 8px}
-.pm-logo.wide img{width:auto;height:32px}
-.pm-logo.word{padding:0 12px}                 /* a wordmark logo (MyStiq): text-height, not icon-height */
-.pm-logo.word img{height:22px}
-.pm-item b{font-size:16px;font-weight:600;letter-spacing:-.015em;color:var(--ink)}
-.pm-name{display:flex;flex-direction:column;line-height:1.25}
+.pm-logo.fill img{width:30px;height:30px;border-radius:8px}
+.pm-logo.wide{width:auto;padding:0 6px}
+.pm-logo.wide img{width:auto;height:22px}
+.pm-logo.word{padding:0 9px}                  /* a wordmark logo (MyStiq): text-height, not icon-height */
+.pm-logo.word img{height:15px}
+.pm-item b{font-size:14.5px;font-weight:600;letter-spacing:-.015em;color:var(--ink)}
+.pm-name{display:flex;align-items:baseline;gap:6px}   /* name and descriptor on one line, to keep the tile slim */
 .pm-name em{font-style:normal;font-size:12.5px;color:var(--muted)}
 @keyframes pmarq{to{transform:translateX(-25%)}}
 
@@ -428,7 +429,7 @@ footer{border-top:1px solid var(--line);padding:64px 0 32px;background:var(--bg)
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
   .anim .reveal{opacity:1;transform:none}
   /* no slider: show the five products once, wrapped */
-  .pm-track{width:auto;flex-wrap:wrap;row-gap:12px}
+  .pm-track{width:auto;flex-wrap:wrap;row-gap:10px}
   .pm-track>[aria-hidden="true"]{display:none}
   .pm-track{justify-content:center}
   .built .marquee{-webkit-mask-image:none;mask-image:none}
@@ -481,7 +482,7 @@ footer{border-top:1px solid var(--line);padding:64px 0 32px;background:var(--bg)
   .inds .wrap{flex-direction:column;align-items:flex-start;gap:16px}
   .inds .label{max-width:none}
   .trusted{margin-top:36px}
-  .built{margin-top:28px}
+  .built{margin-top:22px}
   .trusted-list{width:100%}
   .client{flex:1 1 260px}
   .marquee{width:100%}
