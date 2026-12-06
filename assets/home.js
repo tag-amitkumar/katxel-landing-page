@@ -17,4 +17,21 @@
     });
     track.dataset.cloned = '1';
   }
+
+  /* Products strip: only five items, so the set is repeated three more times
+     (four in all, copies hidden from screen readers) to fill wide screens;
+     the CSS loop then moves exactly one set (-25%). */
+  var ptrack = document.querySelector('.pm-track');
+  if (ptrack && !ptrack.dataset.cloned) {
+    var items = Array.prototype.slice.call(ptrack.children);
+    for (var i = 0; i < 3; i++) {
+      items.forEach(function (el) {
+        var c = el.cloneNode(true);
+        c.setAttribute('aria-hidden', 'true');
+        ptrack.appendChild(c);
+      });
+    }
+    ptrack.dataset.cloned = '1';
+    ptrack.classList.add('is-looping');
+  }
 })();
