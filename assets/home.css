@@ -216,7 +216,7 @@ h3{font-size:19px;letter-spacing:-.02em;line-height:1.3}
 
 /* ---------- products built by Katxel (moving logo strip, right under the clients) ---------- */
 .built{margin:34px auto 0;display:flex;flex-direction:column;align-items:center;gap:16px}
-.built .marquee{flex:none;width:100%}
+.built .marquee{flex:none;width:100%;max-width:680px}   /* as wide as the hero paragraph, not the whole column */
 .pm-track{display:flex;align-items:center;width:max-content;list-style:none;margin:0;padding:4px 0}
 .pm-track.is-looping{animation:pmarq 34s linear infinite}   /* home.js repeats the set 4x; one set = 25% */
 .marquee:hover .pm-track{animation-play-state:paused}
