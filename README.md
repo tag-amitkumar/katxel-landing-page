@@ -106,7 +106,7 @@ files in `assets/logos/` came from each site:
 | `resonanz-career.png` | Resonanz Career (client) | resonanzcareer.com |
 | `movewing-logistics.png` | MoveWing Logistics (client) | movewinglogistics.com |
 | `sendwave.svg` | Send-Wave | send-wave.com |
-| `mystiq.svg` | MyStiq | mystiq.world |
+| `mystiq.png` | MyStiq | the MystiQ wordmark in the mystiq.world header, rendered to PNG (Cormorant Garamond Medium) |
 | `myclinic.png` | MyClinic — Paperless Clinic | medical.katxel.in |
 | `lekha.png` | Lekha | lekha.katxel.in (its SVG icon, rendered to PNG) |
 | `transport-management.png` | Transport Management | the "MW" emblem cropped from the MoveWing logo |
@@ -114,7 +114,7 @@ files in `assets/logos/` came from each site:
 To add a client, copy one `<li class="client">` in the hero of `index.html`. To
 add a product, copy one `<li class="pm-item">` in the hero's `.built` block; use
 `pm-logo fill` for a logo that is already a coloured square tile and
-`pm-logo wide` for a wide one. `home.js` repeats the list to make the loop
+`pm-logo wide` for a wide one (add `word` for a wordmark, as MyStiq does). `home.js` repeats the list to make the loop
 seamless, and with reduced motion the strip shows the list once, wrapped.
 
 ### Adding a page
