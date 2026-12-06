@@ -204,8 +204,8 @@ h3{font-size:19px;letter-spacing:-.02em;line-height:1.3}
 
 /* ---------- trusted by (clients, in the hero) ---------- */
 .trusted{margin:44px auto 0;display:flex;flex-direction:column;align-items:center;gap:16px}
-.trusted .label{display:flex;align-items:center;gap:14px;color:var(--muted-2)}
-.trusted .label::before,.trusted .label::after{content:"";width:40px;height:1px;background:var(--line-2)}
+.trusted .label,.built .label{display:flex;align-items:center;gap:14px;color:var(--muted-2)}
+.trusted .label::before,.trusted .label::after,.built .label::before,.built .label::after{content:"";width:40px;height:1px;background:var(--line-2)}
 .trusted-list{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:14px}
 .client{display:flex;align-items:center;gap:14px;padding:10px 24px 10px 12px;background:#fff;border:1px solid var(--line);
   border-radius:16px;box-shadow:var(--shadow-1);text-align:left}
@@ -214,10 +214,9 @@ h3{font-size:19px;letter-spacing:-.02em;line-height:1.3}
 .client b{font-size:16px;font-weight:600;letter-spacing:-.015em;color:var(--ink)}
 .client em{font-style:normal;font-size:13px;color:var(--muted)}
 
-/* ---------- products we've built (logo slider) ---------- */
-.pstrip{border-top:1px solid var(--line);background:var(--bg)}
-.pstrip .wrap{display:flex;align-items:center;gap:40px;padding-top:24px;padding-bottom:24px}
-.pstrip .label{flex:none;max-width:170px;line-height:1.5}
+/* ---------- products built by Katxel (moving logo strip, right under the clients) ---------- */
+.built{margin:34px auto 0;display:flex;flex-direction:column;align-items:center;gap:16px}
+.built .marquee{flex:none;width:100%}
 .pm-track{display:flex;align-items:center;width:max-content;list-style:none;margin:0;padding:4px 0}
 .pm-track.is-looping{animation:pmarq 34s linear infinite}   /* home.js repeats the set 4x; one set = 25% */
 .marquee:hover .pm-track{animation-play-state:paused}
@@ -429,7 +428,8 @@ footer{border-top:1px solid var(--line);padding:64px 0 32px;background:var(--bg)
   /* no slider: show the five products once, wrapped */
   .pm-track{width:auto;flex-wrap:wrap;row-gap:12px}
   .pm-track>[aria-hidden="true"]{display:none}
-  .pstrip .marquee{-webkit-mask-image:none;mask-image:none}
+  .pm-track{justify-content:center}
+  .built .marquee{-webkit-mask-image:none;mask-image:none}
 }
 
 /* ---------- responsive ---------- */
@@ -476,9 +476,10 @@ footer{border-top:1px solid var(--line);padding:64px 0 32px;background:var(--bg)
   .panel .card-s:last-child{grid-column:1/-1}
   .win-bar .tag{display:none}
   .shot{margin-top:52px}
-  .inds .wrap,.pstrip .wrap{flex-direction:column;align-items:flex-start;gap:16px}
-  .inds .label,.pstrip .label{max-width:none}
+  .inds .wrap{flex-direction:column;align-items:flex-start;gap:16px}
+  .inds .label{max-width:none}
   .trusted{margin-top:36px}
+  .built{margin-top:28px}
   .trusted-list{width:100%}
   .client{flex:1 1 260px}
   .marquee{width:100%}

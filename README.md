@@ -31,7 +31,7 @@ package.json      the one dependency of api/ (nodemailer); Vercel installs it
   favicon.svg       Browser tab icon
   cards/            One illustration per service/track card — see below
   logos/            Client logos (homepage "Trusted by") and product logos
-                    (homepage "Products built by Katxel" strip) — see below
+                    (homepage "Products built by Katxel" strip, under the clients) — see below
 
 ```
 
@@ -97,8 +97,8 @@ it is object-fit cover at 560x240, so a wide crop works best.
 
 ### Client and product logos
 
-The homepage hero shows a "Trusted by our clients" row, and a moving strip under
-the hero lists the products Katxel has built. Neither links anywhere. The logo
+The homepage hero shows a "Trusted by our clients" row, and right under it a
+moving strip lists the products Katxel has built. Neither links anywhere. The logo
 files in `assets/logos/` came from each site:
 
 | File | Shown as | Source |
@@ -112,7 +112,7 @@ files in `assets/logos/` came from each site:
 | `transport-management.png` | Transport Management | the "MW" emblem cropped from the MoveWing logo |
 
 To add a client, copy one `<li class="client">` in the hero of `index.html`. To
-add a product, copy one `<li class="pm-item">` in the `.pstrip` section; use
+add a product, copy one `<li class="pm-item">` in the hero's `.built` block; use
 `pm-logo fill` for a logo that is already a coloured square tile and
 `pm-logo wide` for a wide one. `home.js` repeats the list to make the loop
 seamless, and with reduced motion the strip shows the list once, wrapped.
