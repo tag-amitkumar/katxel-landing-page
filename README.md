@@ -105,6 +105,7 @@ files in `assets/logos/` came from each site:
 |---|---|---|
 | `resonanz-career.png` | Resonanz Career (client) | resonanzcareer.com |
 | `movewing-logistics.png` | MoveWing Logistics (client) | movewinglogistics.com |
+| `master-solar.png` | Master Solar Energy (client) | the logo on its Patna flyer, cut out of the sky background |
 | `sendwave.svg` | Send-Wave | send-wave.com |
 | `mystiq.png` | MyStiq | the MystiQ wordmark in the mystiq.world header, rendered to PNG (Cormorant Garamond Medium) |
 | `myclinic.png` | MyClinic — Paperless Clinic | medical.katxel.in |
