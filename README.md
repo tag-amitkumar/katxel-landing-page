@@ -9,6 +9,7 @@ ops.html        Katxel Ops   — SaaS, process automation, business software & a
 geo.html        Katxel Geo   — GIS survey & data preparation
 learn.html      Katxel Learn — IT & GIS training, internships & placement
 vercel.json     Clean-URL config (see Deploying)
+sitemap.xml     The page list for Google (see Google Search)
 
 ads/            Print-ready adverts (A4 flyer source + PDF) — see ads/README.md
 
@@ -210,6 +211,18 @@ forms fall back to the pre-filled email there.
       numbers inside the illustrative product windows are samples.
 - [ ] **Analytics.** With three products you'll want to know which one draws
       traffic. Plausible or GA4, one snippet in each page's `<head>`.
+
+## Google Search
+
+The live address is `https://www.katxel.in`; `katxel.in` redirects to it. So
+`canonical`, `og:url`, the JSON-LD URLs and `sitemap.xml` all use the `www`
+form. Keep them on it: a canonical that points at a redirect sends Google mixed
+signals about which address to list.
+
+When you add a page, add its clean URL to `sitemap.xml`. When a page's content
+changes in a way visitors would notice, update its `<lastmod>` date. Submit
+`https://www.katxel.in/sitemap.xml` once in Google Search Console; Google
+re-reads it after that.
 
 ## Deploying
 
