@@ -107,13 +107,15 @@ files in `assets/logos/` came from each site:
 | `resonanz-career.png` | Resonanz Career (client) | resonanzcareer.com |
 | `movewing-logistics.png` | MoveWing Logistics (client) | movewinglogistics.com |
 | `master-solar.png` | Master Solar Energy (client) | the logo on its Patna flyer, cut out of the sky background |
+| `cabycal.png` | Cabycal (client) | cabycal.com (the header wordmark, resized) |
 | `sendwave.svg` | Send-Wave | send-wave.com |
 | `mystiq.png` | MyStiq | the MystiQ wordmark in the mystiq.world header, rendered to PNG (Cormorant Garamond Medium) |
 | `myclinic.png` | MyClinic — Paperless Clinic | medical.katxel.in |
 | `lekha.png` | Lekha | lekha.katxel.in (its SVG icon, rendered to PNG) |
 | `transport-management.png` | Transport Management | the "MW" emblem cropped from the MoveWing logo |
 
-To add a client, copy one `<li class="client">` in the hero of `index.html`. To
+To add a client, copy one `<li class="client">` in the hero of `index.html`; give
+the image `class="word"` if the logo is a wide wordmark, as Cabycal's is. To
 add a product, copy one `<li class="pm-item">` in the hero's `.built` block; use
 `pm-logo fill` for a logo that is already a coloured square tile and
 `pm-logo wide` for a wide one (add `word` for a wordmark, as MyStiq does). `home.js` repeats the list to make the loop
