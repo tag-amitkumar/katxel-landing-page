@@ -481,6 +481,11 @@ footer{border-top:1px solid var(--line);padding:64px 0 32px;background:var(--bg)
   .inds .wrap{flex-direction:column;align-items:flex-start;gap:16px}
   .inds .label{max-width:none}
   .trusted{margin-top:36px}
+  /* slightly smaller, so the four logos fit on two rows on a 360px phone */
+  .trusted-list{gap:8px}
+  .client{padding:0 8px}
+  .client img{height:30px}
+  .client img.word{height:20px}
   .built{margin-top:22px}
   .marquee{width:100%}
   .prod-copy{padding:24px 22px 0}
