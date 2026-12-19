@@ -106,7 +106,7 @@ files in `assets/logos/` came from each site:
 |---|---|---|
 | `resonanz-career.png` | Resonanz Career (client) | resonanzcareer.com |
 | `movewing-logistics.png` | MoveWing Logistics (client) | movewinglogistics.com |
-| `master-solar.png` | Master Solar Energy (client) | the logo and lettering on its Patna flyer, cut out of the sky background |
+| `vrinda-green-solar.png` | Vrinda Green Solar (client, formerly Master Solar) | vrindagreens.in (the header logo and name, rendered to PNG) |
 | `cabycal.png` | Cabycal (client) | cabycal.com (the header wordmark, trimmed and resized) |
 | `sendwave.svg` | Send-Wave | send-wave.com |
 | `mystiq.png` | MyStiq | the MystiQ wordmark in the mystiq.world header, rendered to PNG (Cormorant Garamond Medium) |
